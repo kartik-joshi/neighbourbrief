@@ -1,4 +1,31 @@
 {
+ "Assaults: {0} report in November. {1} this year, down {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Attacks: {0} report in November. {1} this year, down {2}% from {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} report in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Assaults: 1 report in November. 46 this year, down 26% from 62 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "হামলা: {0} রিপোর্ট নভেম্বরে। এই বছর {1}, গত বছরের এই সময়ে {3} থেকে {2}% কম।"
+ },
+ "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Attacks: {0} reported in the month of November. {1} this year, down {2}% from this time last year {3}.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Assaults: 2 reports in November. 47 this year, down 24% from 62 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "হামলা: {0} নভেম্বর মাসে রিপোর্ট করে। এই বছর {1}, গত বছরের এই সময়ে {3} থেকে {2}% কম।"
+ },
+ "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Attacks: {0} reported in the month of November. {1} this year, up {2}% from {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Assaults: 12 reports in November. 141 this year, up 4% from 135 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "হামলা: {0} নভেম্বর মাসে রিপোর্ট করে। {1} এই বছর, গত বছরের এই সময়ে {3} থেকে {2}% বেশি।"
+ },
  "Assaults: {0} reports in October. {1} this year, down {2}% from {3} by this time last year. |other,other,one,other": {
   "back": "Attacks: {0} reported in October. {1} decreased by {2}% this year from {3} at this time last year.",
   "created": "2026-11-13",
@@ -44,6 +71,24 @@
   "status": "machine",
   "tr": "হামলা: সেপ্টেম্বরে {0} রিপোর্ট। {1} এ বছর গত বছরের এই সময়ে {3} থেকে {2}% কমেছে।"
  },
+ "Bike thefts: {0} report in November. {1} this year, compared with {2} by this time last year. |one,other,other": {
+  "back": null,
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} report in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Bike thefts: 1 report in November. 5 this year, compared with 3 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "সাইকেল চুরি: নভেম্বর মাসে {0} রিপোর্ট। এ বছর {1} , গত বছরের এই সময়ে {2} এর তুলনায়।"
+ },
+ "Bike thefts: {0} reports in November. {1} this year, compared with {2} by this time last year. |other,other,other": {
+  "back": "Bicycle theft: {0} reported in the month of November. {1} this year compared to {2} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Bike thefts: 2 reports in November. 12 this year, compared with 4 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "সাইকেল চুরি: {0} নভেম্বর মাসে রিপোর্ট করে। গত বছরের এই সময়ে {2} এর তুলনায় এ বছর {1}।"
+ },
  "Bike thefts: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Bicycle theft: {0} reported in October. {1} this year compared to {2} at this time last year.",
   "created": "2026-11-13",
@@ -62,6 +107,15 @@
   "status": "machine",
   "tr": "সাইকেল চুরি: অক্টোবরে {0} রিপোর্ট করা হয়েছে। {1} এ বছর গত বছরের এই সময়ে {3} থেকে {2}% বেড়েছে।"
  },
+ "Break-ins: {0} report in November. {1} this year, compared with {2} by this time last year. |one,other,other": {
+  "back": "Burglary: {0} report in November. {1} this year, compared to {2} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} report in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Break-ins: 1 report in November. 5 this year, compared with 6 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "ঘরে ঢুকে চুরি: নভেম্বর মাসে {0} রিপোর্ট। এ বছর {1} , গত বছরের এই সময়ে {2} এর তুলনায়।"
+ },
  "Break-ins: {0} report in October. {1} this year, up {2}% from {3} by this time last year. |one,other,other,other": {
   "back": "Burglary at home: {0} report in October. {1} This year increased by {3} to {2}% during this period last year.",
   "created": "2026-11-13",
@@ -70,6 +124,24 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "ঘরে ঢুকে চুরি: অক্টোবরে {0} রিপোর্ট। {1} এ বছর গত বছরের এই সময়ের মধ্যে {3} থেকে {2}% বেড়েছে।"
+ },
+ "Break-ins: {0} reports in November. {1} this year, compared with {2} by this time last year. |other,other,other": {
+  "back": "Burglary at home: {0} reported in November. {1} this year compared to {2} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Break-ins: 2 reports in November. 18 this year, compared with 9 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "ঘরে ঢুকে চুরি: {0} নভেম্বর মাসে রিপোর্ট করে। গত বছরের এই সময়ে {2} এর তুলনায় এ বছর {1}।"
+ },
+ "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Burglary at home: {0} reported in Nov. {1} this year, down {2}% from this time last year, {3}.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Break-ins: 3 reports in November. 32 this year, down 32% from 47 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "ঘরে ঢুকে চুরি: {0} নভেম্বর মাসে রিপোর্ট করে। এই বছর {1}, গত বছরের এই সময়ে {3} থেকে {2}% কম।"
  },
  "Break-ins: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Burglary at home: {0} reported in October. {1} this year compared to {2} at this time last year.",
@@ -107,6 +179,15 @@
   "status": "machine",
   "tr": "হত্যাকাণ্ড: অক্টোবরে {0} রিপোর্ট। এ বছর {1} ।"
  },
+ "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |other": {
+  "back": "In November, there were {0} reports to the police in {name}. Reporting to the police does not mean that someone has been charged.",
+  "created": "2026-12-10",
+  "en": "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged.",
+  "example": "In November, there were 5 reports to police in Bendale South. A report to police does not mean anyone was charged.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "নভেম্বরে, {name} সালে পুলিশে {0} রিপোর্ট করা হয়েছিল। পুলিশে রিপোর্ট করা মানে কাউকে অভিযুক্ত করা হয়েছে এমন নয়।"
+ },
  "In October, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |other": {
   "back": "In October, {0} were reported to police in {name}. Reporting to the police does not mean that anyone was charged.",
   "created": "2026-11-13",
@@ -133,6 +214,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "প্রশ্ন? নীচে তালিকাভুক্ত আপনার প্রতিবেশী কমিউনিটি অফিসারদের সাথে কথা বলুন। জরুরি অবস্থায়, কল করুন {0}।"
+ },
+ "Robberies: {0} report in November. {1} this year, compared with {2} by this time last year. |one,other,other": {
+  "back": "Robbery: {0} report in November. {1} this year, compared to {2} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} report in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Robberies: 1 report in November. 6 this year, compared with 8 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "ডাকাতি: নভেম্বর মাসে {0} রিপোর্ট। এ বছর {1} , গত বছরের এই সময়ে {2} এর তুলনায়।"
  },
  "Robberies: {0} report in October. {1} this year, down {2}% from {3} by this time last year. |one,other,other,other": {
   "back": "Robbery: {0} report in October. {1} This year decreased by {3} to {2}% at this time last year.",
@@ -169,6 +259,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "ডাকাতি: সেপ্টেম্বরে {0} রিপোর্ট। গত বছরের এই সময়ে {2} তুলনায় এ বছর {1}।"
+ },
+ "Robberies: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Robbery: {0} reported in the month of November. {1} This year, {3} is up {2}% from this time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Robberies: 4 reports in November. 17 this year, up 21% from 14 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "ডাকাতি: {0} নভেম্বর মাসে রিপোর্ট করে। {1} এই বছর, গত বছরের এই সময়ে {3} থেকে {2}% বেশি।"
  },
  "Robberies: {0} reports in October. {1} this year, compared with {2} by this time last year. |one,other,other": {
   "back": "Robbery: {0} reported in October. {1} this year compared to {2} at this time last year.",
@@ -242,6 +341,15 @@
   "status": "machine",
   "tr": "ডাকাতি: সেপ্টেম্বরে {0} রিপোর্ট। এই বছর {1}, গত বছরের এই সময়ের মধ্যে {3} থেকে {2}% বেড়েছে।"
  },
+ "Shootings: {0} report in November. {1} this year. |one,other": {
+  "back": "Shootings: {0} report in November. {1} this year.",
+  "created": "2026-12-10",
+  "en": "Shootings: {0} report in November. {1} this year.",
+  "example": "Shootings: 1 report in November. 9 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "গুলি চালানো: নভেম্বর মাসে {0} রিপোর্ট। এ বছর {1} ।"
+ },
  "Shootings: {0} report in October. {1} this year. |one,other": {
   "back": "Firing: {0} report in October. {1} this year.",
   "created": "2026-11-13",
@@ -269,6 +377,15 @@
   "status": "machine",
   "tr": "গুলি চালানো: অক্টোবরে {0} রিপোর্ট। এ বছর {1} ।"
  },
+ "Stolen vehicles: {0} report in November. {1} this year, down {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": null,
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} report in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 1 report in November. 28 this year, down 3% from 29 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "চুরি যাওয়া গাড়ি: {0} রিপোর্ট নভেম্বরে। এই বছর {1}, গত বছরের এই সময়ে {3} থেকে {2}% কম।"
+ },
  "Stolen vehicles: {0} report in October. {1} this year, up {2}% from {3} by this time last year. |one,other,other,other": {
   "back": null,
   "created": "2026-11-13",
@@ -277,6 +394,24 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "চুরি যাওয়া গাড়ি: অক্টোবরে {0} রিপোর্ট। {1} এ বছর গত বছরের এই সময়ের মধ্যে {3} থেকে {2}% বেড়েছে।"
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, compared with {2} by this time last year. |other,other,other": {
+  "back": "Stolen cars: {0} reported in November. {1} this year compared to {2} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Stolen vehicles: 2 reports in November. 11 this year, compared with 6 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "চুরি যাওয়া গাড়ি: {0} নভেম্বর মাসে রিপোর্ট করে। গত বছরের এই সময়ে {2} এর তুলনায় এ বছর {1}।"
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Stolen cars: {0} reported in Nov. {1} this year, up {2}% from this time last year, {3}.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 3 reports in November. 52 this year, up 6% from 49 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "চুরি যাওয়া গাড়ি: {0} নভেম্বর মাসে রিপোর্ট করে। {1} এই বছর, গত বছরের এই সময়ে {3} থেকে {2}% বেশি।"
  },
  "Stolen vehicles: {0} reports in October. {1} this year, the same as by this time last year. |one,other": {
   "back": "Stolen cars: {0} reported in October. {1} this year, same as this time last year.",
@@ -296,6 +431,15 @@
   "status": "machine",
   "tr": "চুরি যাওয়া গাড়ি: অক্টোবরে {0} রিপোর্ট করা হয়েছে। {1} এ বছর গত বছরের এই সময়ে {3} থেকে {2}% বেড়েছে।"
  },
+ "Theft from vehicles: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": null,
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 1 report in November. 35 this year, up 6% from 33 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "গাড়ির ভেতর থেকে চুরি: {0} রিপোর্ট নভেম্বর মাসে। এ বছর {1}, গত বছরের এই সময়ে {3} থেকে {2}% বেশি।"
+ },
  "Theft from vehicles: {0} report in October. {1} this year, up {2}% from {3} by this time last year. |one,other,other,other": {
   "back": null,
   "created": "2026-11-13",
@@ -304,6 +448,33 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "গাড়ির ভেতর থেকে চুরি: অক্টোবরে {0} রিপোর্ট। {1} এ বছর গত বছরের এই সময়ের মধ্যে {3} থেকে {2}% বেড়েছে।"
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": null,
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 0 reports in November. 33 this year, down 11% from 37 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "গাড়ির ভেতর থেকে চুরি: {0} নভেম্বর মাসে রিপোর্ট করে। এই বছর {1}, গত বছরের এই সময়ে {3} থেকে {2}% কম।"
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Theft from inside cars: Reported in the month of November {0}. {1} this year, down {2}% from {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 11 reports in November. 99 this year, down 15% from 117 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "গাড়ির ভেতর থেকে চুরি: {0} নভেম্বর মাসে রিপোর্ট করে। এই বছর {1}, গত বছরের এই সময়ে {3} থেকে {2}% কম।"
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Theft from inside cars: {0} reported in the month of November. {1} this year, up {2}% from {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 6 reports in November. 74 this year, up 23% from 60 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "গাড়ির ভেতর থেকে চুরি: {0} নভেম্বর মাসে রিপোর্ট করে। {1} এই বছর, গত বছরের এই সময়ে {3} থেকে {2}% বেশি।"
  },
  "Theft from vehicles: {0} reports in October. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
   "back": null,
@@ -322,6 +493,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "গাড়ির ভেতর থেকে চুরি: অক্টোবরে {0} রিপোর্ট করা হয়েছে। {1} এ বছর গত বছরের এই সময়ে {3} থেকে {2}% বেড়েছে।"
+ },
+ "{name}: safety update for November {0} |other": {
+  "back": "{name}: Security Update for November {0}",
+  "created": "2026-12-10",
+  "en": "{name}: safety update for November {0}",
+  "example": "Bendale South: safety update for November 2026",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "{name}: নভেম্বর {0} এর নিরাপত্তা আপডেট"
  },
  "{name}: safety update for October {0} |other": {
   "back": "{name}: Security Update for October {0}",

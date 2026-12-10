@@ -1,4 +1,67 @@
 {
+ "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |many,few,many,many": {
+  "back": "Attacks: {0} reports in November. {1} this year, {2}% less than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Assaults: 5 reports in November. 93 this year, down 15% from 110 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Нападения: {0} отчёты в ноябре. {1} в этом году, {2}% меньше, чем {3} к этому же времени прошлого года."
+ },
+ "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |many,many,many,few": {
+  "back": "Attacks: {0} reports in November. {1} this year, {2}% less than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Assaults: 7 reports in November. 130 this year, down 15% from 153 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Нападения: {0} отчёты в ноябре. {1} в этом году, {2}% меньше, чем {3} к этому же времени прошлого года."
+ },
+ "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |many,few,few,few": {
+  "back": "Attacks: {0} reported in November. {1} this year, {2}% more than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Assaults: 10 reports in November. 74 this year, up 3% from 72 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Нападения: {0} сообщает в ноябре. {1} в этом году, {2}% больше, чем {3} к этому же времени прошлого года."
+ },
+ "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |many,few,many,many": {
+  "back": "Attacks: {0} reported in November. {1} this year, {2}% more than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Assaults: 26 reports in November. 163 this year, up 12% from 145 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Нападения: {0} сообщает в ноябре. {1} в этом году, {2}% больше, чем {3} к этому же времени прошлого года."
+ },
+ "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |many,many,few,few": {
+  "back": "Attacks: {0} reported in November. {1} this year, {2}% more than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Assaults: 7 reports in November. 135 this year, up 44% from 94 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Нападения: {0} сообщает в ноябре. {1} в этом году, {2}% больше, чем {3} к этому же времени прошлого года."
+ },
+ "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |many,many,many,few": {
+  "back": "Attacks: {0} reported in November. {1} this year, {2}% more than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Assaults: 8 reports in November. 137 this year, up 46% from 94 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Нападения: {0} сообщает в ноябре. {1} в этом году, {2}% больше, чем {3} к этому же времени прошлого года."
+ },
+ "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |many,many,many,many": {
+  "back": "Attacks: {0} reported in November. {1} this year, {2}% more than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Assaults: 19 reports in November. 156 this year, up 8% from 145 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Нападения: {0} сообщает в ноябре. {1} в этом году, {2}% больше, чем {3} к этому же времени прошлого года."
+ },
  "Assaults: {0} reports in October. {1} this year, down {2}% from {3} by this time last year. |few,few,few,many": {
   "back": null,
   "created": "2026-11-13",
@@ -134,6 +197,24 @@
   "status": "machine",
   "tr": "Кражи велосипедов: {0} отчёт в сентябре. {1} в этом году, по сравнению с {2} к этому же времени прошлого года."
  },
+ "Bike thefts: {0} reports in November. {1} this year, compared with {2} by this time last year. |many,many,few": {
+  "back": "Bicycle thefts: {0} reported in November. {1} this year, compared to {2} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Bike thefts: 0 reports in November. 7 this year, compared with 4 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Кражи велосипедов: {0} сообщает в ноябре. {1} в этом году, по сравнению с {2} к этому же времени прошлого года."
+ },
+ "Bike thefts: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |many,many,many,one": {
+  "back": "Bicycle thefts: {0} reports in November. {1} this year, {2}% less than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Bike thefts: 0 reports in November. 11 this year, down 48% from 21 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Кражи велосипедов: {0} отчёты в ноябре. {1} в этом году, {2}% меньше, чем {3} к этому же времени прошлого года."
+ },
  "Bike thefts: {0} reports in October. {1} this year, compared with {2} by this time last year. |many,many,few": {
   "back": null,
   "created": "2026-11-13",
@@ -170,6 +251,24 @@
   "status": "machine",
   "tr": "Кражи велосипедов: {0} отчёты в сентябре. {1} в этом году, это на {2}% больше, чем {3} к этому же времени прошлого года."
  },
+ "Break-ins: {0} report in November. {1} this year, down {2}% from {3} by this time last year. |one,many,many,many": {
+  "back": "Burglary: {0} report in November. {1} this year, {2}% less than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} report in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Break-ins: 1 report in November. 17 this year, down 11% from 19 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Кражи со взломом: {0} отчет в ноябре. {1} в этом году, {2}% меньше, чем {3} к этому же времени прошлого года."
+ },
+ "Break-ins: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |one,many,few,many": {
+  "back": "Burglary: {0} report in November. {1} this year, {2}% more than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Break-ins: 1 report in November. 35 this year, up 94% from 18 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Кражи со взломом: {0} отчет в ноябре. {1} в этом году, {2}% больше, чем {3} к этому же времени прошлого года."
+ },
  "Break-ins: {0} report in October. {1} this year, down {2}% from {3} by this time last year. |one,many,few,many": {
   "back": "Burglary: {0} report in October. {1} this year, down {2}% from {3} at the same time last year.",
   "created": "2026-11-13",
@@ -205,6 +304,42 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Кражи со взломом: {0} отчет в сентябре. {1} в этом году, на {2}% меньше, чем {3} к этому же времени прошлого года."
+ },
+ "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |few,few,few,many": {
+  "back": "Burglary: {0} reports in November. {1} this year, {2}% less than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Break-ins: 2 reports in November. 23 this year, down 23% from 30 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Кражи со взломом: {0} отчёты в ноябре. {1} в этом году, {2}% меньше, чем {3} к этому же времени прошлого года."
+ },
+ "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |few,few,many,many": {
+  "back": "Burglary: {0} reports in November. {1} this year, {2}% less than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Break-ins: 3 reports in November. 24 this year, down 20% from 30 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Кражи со взломом: {0} отчёты в ноябре. {1} в этом году, {2}% меньше, чем {3} к этому же времени прошлого года."
+ },
+ "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |many,few,few,many": {
+  "back": "Burglary: {0} reports in November. {1} this year, {2}% less than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Break-ins: 6 reports in November. 34 this year, down 24% from 45 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Кражи со взломом: {0} отчёты в ноябре. {1} в этом году, {2}% меньше, чем {3} к этому же времени прошлого года."
+ },
+ "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |few,many,many,many": {
+  "back": "Burglary: {0} reported in November. {1} this year, {2}% more than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Break-ins: 3 reports in November. 37 this year, up 106% from 18 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Кражи со взломом: {0} сообщает в ноябре. {1} в этом году, {2}% больше, чем {3} к этому же времени прошлого года."
  },
  "Break-ins: {0} reports in October. {1} this year, compared with {2} by this time last year. |few,few,many": {
   "back": "Burglaries: {0} reports in October. {1} this year, up from {2} at the same time last year.",
@@ -278,6 +413,15 @@
   "status": "machine",
   "tr": "Кражи со взломом: {0} отчёты в сентябре. {1} в этом году, это на {2}% больше, чем {3} к этому же времени прошлого года."
  },
+ "Homicides: {0} reports in November. {1} this year. |many,one": {
+  "back": "Homicides: {0} reported in November. {1} this year.",
+  "created": "2026-12-10",
+  "en": "Homicides: {0} reports in November. {1} this year.",
+  "example": "Homicides: 0 reports in November. 1 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Убийства: {0} сообщает в ноябре. {1} в этом году."
+ },
  "Homicides: {0} reports in October. {1} this year. |many,one": {
   "back": "Murders: {0} reports in October. {1} this year.",
   "created": "2026-11-14",
@@ -286,6 +430,33 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Убийства: {0} отчёты в октябре. {1} в этом году."
+ },
+ "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |few": {
+  "back": "In November, {name} received {0} reports to the police. Reporting to the police does not mean that anyone has been charged.",
+  "created": "2026-12-10",
+  "en": "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged.",
+  "example": "In November, there were 22 reports to police in Newtonbrook West. A report to police does not mean anyone was charged.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "В ноябре в {name} поступило {0} сообщения в полицию. Сообщение в полицию не означает, что кто-либо был обвинён."
+ },
+ "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |many": {
+  "back": "In November, {name} received {0} reports to the police. Reporting to the police does not mean that anyone has been charged.",
+  "created": "2026-12-10",
+  "en": "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged.",
+  "example": "In November, there were 16 reports to police in Bathurst Manor. A report to police does not mean anyone was charged.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "В ноябре в {name} поступило {0} сообщения в полицию. Сообщение в полицию не означает, что кто-либо был обвинён."
+ },
+ "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |one": {
+  "back": "In November, {name} received {0} reports to the police. Reporting to the police does not mean that anyone has been charged.",
+  "created": "2026-12-10",
+  "en": "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged.",
+  "example": "In November, there were 31 reports to police in High Park North. A report to police does not mean anyone was charged.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "В ноябре в {name} поступило {0} сообщения в полицию. Сообщение в полицию не означает, что кто-либо был обвинён."
  },
  "In October, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |few": {
   "back": "In October, {name} received {0} reports to the police. Reporting to the police does not mean that someone has been charged.",
@@ -313,6 +484,24 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Вопросы? Свяжитесь с местным полицейским отделом, указанным ниже. В экстренной ситуации звоните {0}."
+ },
+ "Robberies: {0} report in November. {1} this year, compared with {2} by this time last year. |one,many,many": {
+  "back": "Robberies: {0} report in November. {1} this year, compared to {2} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} report in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Robberies: 1 report in November. 20 this year, compared with 8 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Грабежи: {0} отчет в ноябре. {1} в этом году, по сравнению с {2} к этому же времени прошлого года."
+ },
+ "Robberies: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |one,many,many,many": {
+  "back": "Robberies: {0} report in November. {1} this year, {2}% more than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Robberies: 1 report in November. 20 this year, up 25% from 16 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Грабежи: {0} отчет в ноябре. {1} в этом году, {2}% больше, чем {3} к этому же времени прошлого года."
  },
  "Robberies: {0} report in October. {1} this year, compared with {2} by this time last year. |one,many,many": {
   "back": "Robberies: {0} report in October. {1} this year, up from {2} at the same time last year.",
@@ -350,6 +539,15 @@
   "status": "machine",
   "tr": "Грабежи: {0} отчёты в октябре. {1} в этом году это {2}% больше, чем {3} к этому времени прошлого года."
  },
+ "Shootings: {0} reports in November. {1} this year. |many,few": {
+  "back": "Shooting incidents: {0} reported in November. {1} this year.",
+  "created": "2026-12-10",
+  "en": "Shootings: {0} reports in November. {1} this year.",
+  "example": "Shootings: 0 reports in November. 2 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Случаи стрельбы: {0} сообщает в ноябре. {1} в этом году."
+ },
  "Shootings: {0} reports in October. {1} this year. |many,few": {
   "back": "Shooting cases: {0} reports in October. {1} this year.",
   "created": "2026-11-13",
@@ -367,6 +565,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Случаи стрельбы: {0} отчёты в сентябре. {1} в этом году."
+ },
+ "Stolen vehicles: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |one,few,many,few": {
+  "back": "Car thefts: {0} report in November. {1} this year, {2}% more than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 1 report in November. 23 this year, up 5% from 22 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Угоны автомобилей: {0} отчет в ноябре. {1} в этом году, {2}% больше, чем {3} к этому же времени прошлого года."
  },
  "Stolen vehicles: {0} report in October. {1} this year, down {2}% from {3} by this time last year. |one,one,few,many": {
   "back": "Car thefts: {0} report in October. {1} this year, down {2}% from {3} at the same time last year.",
@@ -394,6 +601,42 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Угоны автомобилей: {0} отчёт в сентябре. {1} в этом году, это {2}% больше, чем {3} к этому же времени прошлого года."
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |few,few,many,many": {
+  "back": "Car thefts: {0} reports in November. {1} this year, {2}% less than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 2 reports in November. 23 this year, down 39% from 38 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Угоны автомобилей: {0} отчёты в ноябре. {1} в этом году, {2}% меньше, чем {3} к этому же времени прошлого года."
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |few,many,many,few": {
+  "back": "Car thefts: {0} reported in November. {1} this year, {2}% more than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 4 reports in November. 110 this year, up 17% from 94 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Угоны автомобилей: {0} сообщает в ноябре. {1} в этом году, {2}% больше, чем {3} к этому же времени прошлого года."
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |few,one,one,many": {
+  "back": "Car thefts: {0} reported in November. {1} this year, {2}% more than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 2 reports in November. 21 this year, up 31% from 16 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Угоны автомобилей: {0} сообщает в ноябре. {1} в этом году, {2}% больше, чем {3} к этому же времени прошлого года."
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |many,few,many,one": {
+  "back": "Car thefts: {0} reported in November. {1} this year, {2}% more than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 8 reports in November. 43 this year, up 5% from 41 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Угоны автомобилей: {0} сообщает в ноябре. {1} в этом году, {2}% больше, чем {3} к этому же времени прошлого года."
  },
  "Stolen vehicles: {0} reports in October. {1} this year, compared with {2} by this time last year. |few,many,many": {
   "back": "Car thefts: {0} reports in October. {1} this year, up from {2} at the same time last year.",
@@ -476,6 +719,15 @@
   "status": "machine",
   "tr": "Угоны автомобилей: {0} отчёты в сентябре. {1} в этом году, это на {2}% больше, чем {3} к этому же времени прошлого года."
  },
+ "Theft from vehicles: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |one,many,many,many": {
+  "back": "Car thefts: {0} report in November. {1} this year, {2}% more than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 1 report in November. 25 this year, up 39% from 18 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Кражи из автомобилей: {0} отчет в ноябре. {1} в этом году, {2}% больше, чем {3} к этому же времени прошлого года."
+ },
  "Theft from vehicles: {0} report in September. {1} this year, compared with {2} by this time last year. |one,few,many": {
   "back": "Thefts from cars: {0} report in September. {1} this year, compared to {2} by the same time last year.",
   "created": "2026-10-24",
@@ -493,6 +745,33 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Кражи из автомобилей: {0} отчет в сентябре. {1} в этом году, на {2}% меньше, чем {3} к этому же времени прошлого года."
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |few,many,many,few": {
+  "back": "Car thefts: {0} reports in November. {1} this year, {2}% less than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 4 reports in November. 56 this year, down 12% from 64 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Кражи из автомобилей: {0} отчёты в ноябре. {1} в этом году, {2}% меньше, чем {3} к этому же времени прошлого года."
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |few,many,many,many": {
+  "back": "Car thefts: {0} reports in November. {1} this year, {2}% less than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 4 reports in November. 12 this year, down 56% from 27 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Кражи из автомобилей: {0} отчёты в ноябре. {1} в этом году, {2}% меньше, чем {3} к этому же времени прошлого года."
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |few,many,few,many": {
+  "back": "Car thefts: {0} reported in November. {1} this year, {2}% more than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 4 reports in November. 37 this year, up 3% from 36 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Кражи из автомобилей: {0} сообщает в ноябре. {1} в этом году, {2}% больше, чем {3} к этому же времени прошлого года."
  },
  "Theft from vehicles: {0} reports in October. {1} this year, compared with {2} by this time last year. |few,many,many": {
   "back": null,
@@ -593,6 +872,33 @@
   "status": "machine",
   "tr": "Кражи из автомобилей: {0} отчёты в сентябре. {1} в этом году, это на {2}% больше, чем {3} к этому же времени прошлого года."
  },
+ "Thefts over $5,000: {0} report in November. {1} this year, compared with {2} by this time last year. |one,many,many": {
+  "back": "Thefts over $5,000: {0} report in November. {1} this year, compared to {2} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Thefts over $5,000: {0} report in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Thefts over $5,000: 1 report in November. 12 this year, compared with 9 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Кражи на сумму свыше $5,000: {0} отчет в ноябре. {1} в этом году, по сравнению с {2} к этому же времени прошлого года."
+ },
+ "Thefts over $5,000: {0} reports in November. {1} this year, compared with {2} by this time last year. |few,many,many": {
+  "back": "Thefts over $5,000: {0} reported in November. {1} this year, compared to {2} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Thefts over $5,000: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Thefts over $5,000: 2 reports in November. 9 this year, compared with 5 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Кражи на сумму свыше $5,000: {0} сообщает в ноябре. {1} в этом году, по сравнению с {2} к этому же времени прошлого года."
+ },
+ "Thefts over $5,000: {0} reports in November. {1} this year, compared with {2} by this time last year. |many,many,many": {
+  "back": "Thefts over $5,000: {0} reported in November. {1} this year, compared to {2} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Thefts over $5,000: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Thefts over $5,000: 0 reports in November. 8 this year, compared with 10 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Кражи на сумму свыше $5,000: {0} сообщает в ноябре. {1} в этом году, по сравнению с {2} к этому же времени прошлого года."
+ },
  "Thefts over $5,000: {0} reports in October. {1} this year, compared with {2} by this time last year. |few,many,many": {
   "back": null,
   "created": "2026-11-13",
@@ -619,6 +925,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Кражи на сумму свыше $5,000: {0} отчёты в октябре. {1} в этом году это {2}% больше, чем {3} к этому времени прошлого года."
+ },
+ "{name}: safety update for November {0} |many": {
+  "back": "{name}: November {0} Security Update",
+  "created": "2026-12-10",
+  "en": "{name}: safety update for November {0}",
+  "example": "Bathurst Manor: safety update for November 2026",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "{name}: обновление безопасности за ноябрь {0}"
  },
  "{name}: safety update for October {0} |many": {
   "back": null,

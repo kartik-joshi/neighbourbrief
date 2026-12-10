@@ -64,6 +64,14 @@ def label() -> str:
     return f"Cohere ({s.cohere_chat_model})"
 
 
+def _monthly_limit(r) -> bool:
+    try:
+        msg = str((r.json() or {}).get("message", ""))
+    except ValueError:
+        return False
+    return "/ month" in msg or "per month" in msg
+
+
 def _post(path: str, body: dict, timeout: float = 60.0) -> dict:
     s = get_settings()
     if not s.cohere_api_key:
@@ -78,6 +86,9 @@ def _post(path: str, body: dict, timeout: float = 60.0) -> dict:
             r = httpx.post(f"{BASE}/{path}", json=body, headers=headers, timeout=timeout)
         except httpx.HTTPError as exc:
             raise CohereUnavailable(f"Cohere is unreachable ({type(exc).__name__}).") from exc
+        if r.status_code == 429 and _monthly_limit(r):  # the key's month is used up: retrying only wastes calls
+            raise CohereUnavailable("The Cohere key's monthly call limit is used up (trial keys: 1,000 calls a month, "
+                                    "shared by every project using the key). Add another key or wait for next month.")
         if r.status_code == 429 and attempt < 2:  # rate limited (trial keys): wait as asked, then retry
             try:
                 wait = min(float(r.headers.get("Retry-After", "")), 20.0)

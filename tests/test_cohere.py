@@ -114,3 +114,15 @@ def test_monthly_budget_stops_calls_and_counts_retries(key, monkeypatch):
 def test_budget_resets_each_month(key, monkeypatch):
     cohere.USAGE_FILE.write_text('{"month": "2000-01", "calls": 999}', encoding="utf-8")
     assert cohere.usage()["calls"] == 0
+
+
+def test_monthly_limit_is_not_retried(key, monkeypatch):
+    sent = []
+
+    def post(url, json, headers, timeout):
+        sent.append(url)
+        return Resp(429, {"message": "You are using a Trial key, which is limited to 1000 API calls / month."})
+    monkeypatch.setattr(httpx, "post", post)
+    with pytest.raises(cohere.CohereUnavailable, match="monthly call limit"):
+        cohere.chat([{"role": "user", "content": "q"}])
+    assert len(sent) == 1 and cohere.usage()["calls"] == 1

@@ -1,4 +1,13 @@
 {
+ "Assaults: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |one,one,many,many": {
+  "back": "Seizures: {0} report in November. {1} this year, {2}% more than {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Assaults: 1 report in November. 41 this year, up 5% from 39 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Напади: {0} звіт у листопаді. {1} цього року, це {2}% більше, ніж {3} до цього ж часу минулого року."
+ },
  "Assaults: {0} reports in October. {1} this year, up {2}% from {3} by this time last year. |few,many,many,few": {
   "back": "Seizures: {0} reports in October. {1} this year, up {2}% from {3} at this time last year.",
   "created": "2026-11-13",
@@ -89,6 +98,15 @@
   "status": "machine",
   "tr": "Крадіжки велосипедів: {0} звіт у жовтні. {1} цього року, порівняно з {2} на цей час минулого року."
  },
+ "Homicides: {0} reports in November. {1} this year. |many,one": {
+  "back": "Homicides: {0} reported in November. {1} this year.",
+  "created": "2026-12-10",
+  "en": "Homicides: {0} reports in November. {1} this year.",
+  "example": "Homicides: 0 reports in November. 1 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Вбивства: {0} звіт у листопаді. {1} цього року."
+ },
  "Homicides: {0} reports in October. {1} this year. |many,one": {
   "back": "Homicides: {0} reports in October. {1} this year.",
   "created": "2026-11-13",
@@ -106,6 +124,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Вбивства: {0} звіти у вересні. {1} цього року."
+ },
+ "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |many": {
+  "back": "In November, the {name} police received {0} reports. A police report does not mean anyone has been charged.",
+  "created": "2026-12-10",
+  "en": "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged.",
+  "example": "In November, there were 8 reports to police in Humber Heights-Westmount. A report to police does not mean anyone was charged.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "У листопаді в {name} році до поліції надійшло {0} повідомлення. Повідомлення поліції не означає, що когось звинуватили."
  },
  "In October, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |many": {
   "back": "In October, there were {0} reports to police in {name}. Reporting to police does not mean someone has been charged.",
@@ -134,6 +161,15 @@
   "status": "machine",
   "tr": "Є питання? Поговоріть із місцевими офіцерами спільноти, наведені нижче. У разі надзвичайної ситуації зателефонуйте {0}."
  },
+ "Robberies: {0} report in November. {1} this year, compared with {2} by this time last year. |one,few,many": {
+  "back": "Robbery: {0} report in November. {1} this year compared to {2} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} report in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Robberies: 1 report in November. 2 this year, compared with 6 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Пограбування: {0} звіт у листопаді. {1} цього року порівняно з {2} на цей час минулого року."
+ },
  "Robberies: {0} report in September. {1} this year, compared with {2} by this time last year. |one,many,many": {
   "back": "Robberies: {0} report in September. {1} this year, up from {2} at this time last year.",
   "created": "2026-10-24",
@@ -151,6 +187,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Пограбування: {0} повідомлень у вересні. {1} цього року, порівняно з {2} на цей час минулого року."
+ },
+ "Shootings: {0} reports in November. {1} this year. |many,few": {
+  "back": "Shootings: {0} reported in November. {1} this year.",
+  "created": "2026-12-10",
+  "en": "Shootings: {0} reports in November. {1} this year.",
+  "example": "Shootings: 0 reports in November. 2 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Стрілянина: {0} звіт у листопаді. {1} цього року."
  },
  "Shootings: {0} reports in October. {1} this year. |many,few": {
   "back": "Shooting: {0} reports in October. {1} this year.",
@@ -187,6 +232,24 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Викрадені автомобілі: {0} звіт у жовтні. {1} цього року це {2}% більше, ніж {3} на цей час минулого року."
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |few,few,many,many": {
+  "back": "Stolen cars: {0}rd report in November. {1} this year, which is {2}% more than {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 3 reports in November. 22 this year, up 16% from 19 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Викрадені автомобілі: {0} звіт у листопаді. {1} цього року, це на {2}% більше, ніж {3} на цей час минулого року."
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |few,one,many,many": {
+  "back": "Stolen cars: {0}nd report in November. {1} this year, which is {2}% more than {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 2 reports in November. 21 this year, up 11% from 19 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Викрадені автомобілі: {0} звіт у листопаді. {1} цього року, це на {2}% більше, ніж {3} на цей час минулого року."
  },
  "Stolen vehicles: {0} reports in October. {1} this year, down {2}% from {3} by this time last year. |few,many,few,many": {
   "back": "Stolen cars: {0} reports in October. {1} this year, down {2}% from {3} at this time last year.",
@@ -251,6 +314,15 @@
   "status": "machine",
   "tr": "Крадіжки з автомобілів: {0} звіт у вересні. {1} цього року це {2}% більше, ніж {3} за цей час минулого року."
  },
+ "Theft from vehicles: {0} reports in November. {1} this year, compared with {2} by this time last year. |few,few,many": {
+  "back": "Car thefts: {0} reported in November. {1} this year compared to {2} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Theft from vehicles: 3 reports in November. 22 this year, compared with 9 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Крадіжки з автомобілів: {0} звітує у листопаді. {1} цього року порівняно з {2} на цей час минулого року."
+ },
  "Theft from vehicles: {0} reports in October. {1} this year, compared with {2} by this time last year. |few,many,many": {
   "back": "Thefts from cars: {0} reports in October. {1} this year, up from {2} at this time last year.",
   "created": "2026-11-13",
@@ -295,6 +367,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Крадіжки на суму понад $5,000: {0} звіт у жовтні. {1} цього року, на {2}% менше, ніж {3} на цей час минулого року."
+ },
+ "{name}: safety update for November {0} |many": {
+  "back": "{name}: Security Update for November {0}",
+  "created": "2026-12-10",
+  "en": "{name}: safety update for November {0}",
+  "example": "Humber Heights-Westmount: safety update for November 2026",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "{name}: оновлення безпеки на листопад {0}"
  },
  "{name}: safety update for October {0} |many": {
   "back": "{name}: October {0} Security Update",

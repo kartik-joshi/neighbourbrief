@@ -1,4 +1,13 @@
 {
+ "Assaults: {0} report in November. {1} this year, down {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Assaults: {0} report in November. {1} this year, {2}% lower than {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} report in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Assaults: 1 report in November. 30 this year, down 40% from 50 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Agresiones: {0} informe en noviembre. {1} este año, por debajo {2}% respecto a {3} por estas fechas del año pasado."
+ },
  "Assaults: {0} report in October. {1} this year, up {2}% from {3} by this time last year. |one,other,other,other": {
   "back": "Aggressions: {0} report in October. {1} this year, {2}% more than {3} at this time last year.",
   "created": "2026-11-13",
@@ -7,6 +16,42 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Agresiones: {0} informe en octubre. {1} este año, {2}% más que {3} por estas fechas del año pasado."
+ },
+ "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,one,other": {
+  "back": "Assaults: {0} reports in November. {1} this year, down {2}% compared to {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Assaults: 20 reports in November. 241 this year, down 1% from 244 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Agresiones: {0} informes en noviembre. {1} este año, por debajo de {2}% respecto a {3} por estas fechas del año pasado."
+ },
+ "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Assaults: {0} reports in November. {1} this year, down {2}% compared to {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Assaults: 7 reports in November. 198 this year, down 4% from 207 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Agresiones: {0} informes en noviembre. {1} este año, por debajo de {2}% respecto a {3} por estas fechas del año pasado."
+ },
+ "Assaults: {0} reports in November. {1} this year, the same as by this time last year. |other,other": {
+  "back": "Assaults: {0} reports in November. {1} this year, the same as around this time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, the same as by this time last year.",
+  "example": "Assaults: 40 reports in November. 475 this year, the same as by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Agresiones: {0} informes en noviembre. {1} este año, igual que por estas fechas del año pasado."
+ },
+ "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Assaults: {0} reports in November. {1} this year, an increase of {2}% compared to {3} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Assaults: 7 reports in November. 109 this year, up 9% from 100 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Agresiones: {0} informes en noviembre. {1} este año, un aumento {2}% respecto a {3} por estas fechas del año pasado."
  },
  "Assaults: {0} reports in October. {1} this year, down {2}% from {3} by this time last year. |other,other,one,other": {
   "back": "Assaults: {0} reports in October. {1} this year, down {2}% from {3} at this time last year.",
@@ -89,6 +134,33 @@
   "status": "machine",
   "tr": "Agresiones: {0} informes en septiembre. {1} este año, {2}% más que {3} por estas fechas del año pasado."
  },
+ "Bike thefts: {0} report in November. {1} this year, compared with {2} by this time last year. |one,other,other": {
+  "back": "Bicycle thefts: {0} report in November. {1} this year, compared to {2} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} report in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Bike thefts: 1 report in November. 7 this year, compared with 9 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos de bicicletas: {0} informe en noviembre. {1} este año, en comparación con {2} por estas fechas del año pasado."
+ },
+ "Bike thefts: {0} report in November. {1} this year, down {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Bicycle thefts: {0} report in November. {1} this year, down {2}% compared to {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} report in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Bike thefts: 1 report in November. 11 this year, down 21% from 14 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos de bicicletas: {0} informe en noviembre. {1} este año, por debajo {2}% respecto a {3} por estas fechas del año pasado."
+ },
+ "Bike thefts: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Bicycle thefts: {0} report in November. {1} this year, {2}% above {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Bike thefts: 1 report in November. 26 this year, up 30% from 20 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos de bicicletas: {0} informe en noviembre. {1} este año, {2}% por encima de {3} por estas fechas del año pasado."
+ },
  "Bike thefts: {0} report in October. {1} this year, compared with {2} by this time last year. |one,other,other": {
   "back": "Bicycle thefts: {0} report in October. {1} this year, compared to {2} at this time last year.",
   "created": "2026-11-13",
@@ -133,6 +205,51 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Robos de bicicletas: {0} informe en septiembre. {1} este año, {2}% menos que {3} por estas fechas el año pasado."
+ },
+ "Bike thefts: {0} reports in November. {1} this year, compared with {2} by this time last year. |other,other,one": {
+  "back": "Bicycle thefts: {0} reports in November. {1} this year, compared to {2} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Bike thefts: 0 reports in November. 5 this year, compared with 1 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos de bicicletas: {0} informes en noviembre. {1} este año, en comparación con {2} por estas fechas del año pasado."
+ },
+ "Bike thefts: {0} reports in November. {1} this year, compared with {2} by this time last year. |other,other,other": {
+  "back": "Bicycle thefts: {0} reports in November. {1} this year, compared to {2} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Bike thefts: 0 reports in November. 8 this year, compared with 4 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos de bicicletas: {0} informes en noviembre. {1} este año, en comparación con {2} por estas fechas del año pasado."
+ },
+ "Bike thefts: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Bicycle thefts: {0} reports in November. {1} this year, down {2}% compared to {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Bike thefts: 3 reports in November. 58 this year, down 9% from 64 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos de bicicletas: {0} informes en noviembre. {1} este año, por debajo de {2}% respecto a {3} por estas fechas del año pasado."
+ },
+ "Bike thefts: {0} reports in November. {1} this year, the same as by this time last year. |other,other": {
+  "back": "Bicycle thefts: {0} reports in November. {1} this year, just like around this time last year.",
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} reports in November. {1} this year, the same as by this time last year.",
+  "example": "Bike thefts: 3 reports in November. 21 this year, the same as by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos de bicicletas: {0} informes en noviembre. {1} este año, igual que por estas fechas del año pasado."
+ },
+ "Bike thefts: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Bicycle thefts: {0} reports in November. {1} this year, a {2}% increase compared to {3} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Bike thefts: 0 reports in November. 25 this year, up 25% from 20 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos de bicicletas: {0} informes en noviembre. {1} este año, un aumento {2}% respecto a {3} por estas fechas del año pasado."
  },
  "Bike thefts: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Bike thefts: {0} reports in October. {1} this year, compared to {2} at this time last year.",
@@ -197,6 +314,42 @@
   "status": "machine",
   "tr": "Robos de bicicletas: {0} informes en septiembre. {1} este año, {2}% más que {3} por estas fechas del año pasado."
  },
+ "Break-ins: {0} report in November. {1} this year, compared with {2} by this time last year. |one,other,other": {
+  "back": "Robberies with break-ins: {0} report in November. {1} this year, compared to {2} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} report in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Break-ins: 1 report in November. 8 this year, compared with 13 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos con allanamiento: {0} informe en noviembre. {1} este año, en comparación con {2} por estas fechas del año pasado."
+ },
+ "Break-ins: {0} report in November. {1} this year, down {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Robberies with raids: {0} report in November. {1} this year, down {2}% compared to {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} report in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Break-ins: 1 report in November. 16 this year, down 24% from 21 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos con allanamiento: {0} informe en noviembre. {1} este año, por debajo {2}% respecto a {3} por estas fechas del año pasado."
+ },
+ "Break-ins: {0} report in November. {1} this year, the same as by this time last year. |one,other": {
+  "back": "Robberies with raids: {0} report in November. {1} this year, just like around this time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} report in November. {1} this year, the same as by this time last year.",
+  "example": "Break-ins: 1 report in November. 29 this year, the same as by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos con allanamiento: {0} informe en noviembre. {1} este año, igual que por estas fechas del año pasado."
+ },
+ "Break-ins: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Robberies with raids: {0} report in November. {1} this year, {2}% above {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Break-ins: 1 report in November. 15 this year, up 15% from 13 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos con allanamiento: {0} informe en noviembre. {1} este año, {2}% por encima de {3} por estas fechas del año pasado."
+ },
  "Break-ins: {0} report in October. {1} this year, compared with {2} by this time last year. |one,other,other": {
   "back": "Robberies: {0} report in October. {1} this year, compared to {2} at this time last year.",
   "created": "2026-11-13",
@@ -241,6 +394,33 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Robos con allanamiento: {0} informe en septiembre. {1} este año, {2}% más que {3} por estas fechas del año pasado."
+ },
+ "Break-ins: {0} reports in November. {1} this year, compared with {2} by this time last year. |other,other,other": {
+  "back": "Robberies with raids: {0} reports in November. {1} this year, compared to {2} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Break-ins: 2 reports in November. 9 this year, compared with 22 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos con allanamiento: {0} informes en noviembre. {1} este año, en comparación con {2} por estas fechas del año pasado."
+ },
+ "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Robberies with raids: {0} reports in November. {1} this year, down {2}% compared to {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Break-ins: 3 reports in November. 20 this year, down 43% from 35 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos con allanamiento: {0} informes en noviembre. {1} este año, por debajo de {2}% respecto a {3} por estas fechas del año pasado."
+ },
+ "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Robberies with raids: {0} reports in November. {1} this year, an increase of {2}% compared to {3} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Break-ins: 2 reports in November. 65 this year, up 67% from 39 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos con allanamiento: {0} informes en noviembre. {1} este año, un aumento {2}% respecto a {3} por estas fechas del año pasado."
  },
  "Break-ins: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Burglaries: {0} reports in October. {1} this year, compared to {2} this time last year.",
@@ -314,6 +494,24 @@
   "status": "machine",
   "tr": "Homicidios: {0} informe en octubre. {1} este año."
  },
+ "Homicides: {0} reports in November. {1} this year. |other,one": {
+  "back": "Homicides: {0} reports in November. {1} this year.",
+  "created": "2026-12-10",
+  "en": "Homicides: {0} reports in November. {1} this year.",
+  "example": "Homicides: 0 reports in November. 1 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Homicidios: {0} informes en noviembre. {1} este año."
+ },
+ "Homicides: {0} reports in November. {1} this year. |other,other": {
+  "back": "Homicides: {0} reports in November. {1} this year.",
+  "created": "2026-12-10",
+  "en": "Homicides: {0} reports in November. {1} this year.",
+  "example": "Homicides: 0 reports in November. 2 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Homicidios: {0} informes en noviembre. {1} este año."
+ },
  "Homicides: {0} reports in October. {1} this year. |other,one": {
   "back": "Homicides: {0} reports in October. {1} this year.",
   "created": "2026-11-13",
@@ -349,6 +547,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Homicidios: {0} informes en septiembre. {1} este año."
+ },
+ "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |other": {
+  "back": "In November, there were {0} police reports in {name}. A police report does not mean no one has been charged.",
+  "created": "2026-12-10",
+  "en": "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged.",
+  "example": "In November, there were 12 reports to police in Black Creek. A report to police does not mean anyone was charged.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "En noviembre, hubo {0} denuncias a la policía en {name}. Una denuncia a la policía no significa que nadie haya sido acusado."
  },
  "In October, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |other": {
   "back": "In October, there were {0} complaints to the police in {name}. A report to the police does not mean that no one has been charged.",
@@ -386,6 +593,42 @@
   "status": "machine",
   "tr": "¿Preguntas? Habla con tus Agentes Comunitarios de Barrio, que se indican a continuación. En caso de emergencia, llama {0}."
  },
+ "Robberies: {0} report in November. {1} this year, compared with {2} by this time last year. |one,other,other": {
+  "back": "Robberies with violence: {0} report in November. {1} this year, compared to {2} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} report in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Robberies: 1 report in November. 9 this year, compared with 13 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos con violencia: {0} informe en noviembre. {1} este año, en comparación con {2} por estas fechas del año pasado."
+ },
+ "Robberies: {0} report in November. {1} this year, down {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Robberies with violence: {0} report in November. {1} this year, down {2}% compared to {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} report in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Robberies: 1 report in November. 16 this year, down 24% from 21 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos con violencia: {0} informe en noviembre. {1} este año, por debajo {2}% respecto a {3} por estas fechas del año pasado."
+ },
+ "Robberies: {0} report in November. {1} this year, the same as by this time last year. |one,other": {
+  "back": "Robberies with violence: {0} report in November. {1} this year, just like around this time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} report in November. {1} this year, the same as by this time last year.",
+  "example": "Robberies: 1 report in November. 10 this year, the same as by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos con violencia: {0} informe en noviembre. {1} este año, igual que por estas fechas del año pasado."
+ },
+ "Robberies: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Robberies with violence: {0} report in November. {1} this year, {2}% above {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Robberies: 1 report in November. 27 this year, up 17% from 23 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos con violencia: {0} informe en noviembre. {1} este año, {2}% por encima de {3} por estas fechas del año pasado."
+ },
  "Robberies: {0} report in October. {1} this year, compared with {2} by this time last year. |one,other,other": {
   "back": "Robberies with violence: {0} report in October. {1} this year, compared to {2} at this time last year.",
   "created": "2026-11-13",
@@ -412,6 +655,42 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Robos con violencia: {0} informe en septiembre. {1} este año, comparado con {2} por estas fechas el año pasado."
+ },
+ "Robberies: {0} reports in November. {1} this year, compared with {2} by this time last year. |other,other,other": {
+  "back": "Robberies with violence: {0} reports in November. {1} this year, compared to {2} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Robberies: 0 reports in November. 8 this year, compared with 13 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos con violencia: {0} informes en noviembre. {1} este año, en comparación con {2} por estas fechas del año pasado."
+ },
+ "Robberies: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Robberies with violence: {0} reports in November. {1} this year, down {2}% compared to {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Robberies: 0 reports in November. 11 this year, down 8% from 12 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos con violencia: {0} informes en noviembre. {1} este año, por debajo de {2}% respecto a {3} por estas fechas del año pasado."
+ },
+ "Robberies: {0} reports in November. {1} this year, the same as by this time last year. |other,other": {
+  "back": "Robberies with violence: {0} reports in November. {1} this year, the same as around this time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} reports in November. {1} this year, the same as by this time last year.",
+  "example": "Robberies: 4 reports in November. 14 this year, the same as by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos con violencia: {0} informes en noviembre. {1} este año, igual que por estas fechas del año pasado."
+ },
+ "Robberies: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Robberies with violence: {0} reports in November. {1} this year, a {2}% increase compared to {3} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Robberies: 2 reports in November. 28 this year, up 22% from 23 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos con violencia: {0} informes en noviembre. {1} este año, un aumento {2}% respecto a {3} por estas fechas del año pasado."
  },
  "Robberies: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Robberies with violence: {0} reports in October. {1} this year, compared to {2} at this time last year.",
@@ -485,6 +764,15 @@
   "status": "machine",
   "tr": "Robos con violencia: {0} informes en septiembre. {1} este año, {2}% más que {3} por estas fechas del año pasado."
  },
+ "Shootings: {0} report in November. {1} this year. |one,other": {
+  "back": "Shootings: {0} report in November. {1} this year.",
+  "created": "2026-12-10",
+  "en": "Shootings: {0} report in November. {1} this year.",
+  "example": "Shootings: 1 report in November. 2 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Tiroteos: {0} informe en noviembre. {1} este año."
+ },
  "Shootings: {0} report in October. {1} this year. |one,other": {
   "back": "Shootings: {0} report in October. {1} this year.",
   "created": "2026-11-13",
@@ -502,6 +790,24 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Tiroteos: {0} informe en septiembre. {1} este año."
+ },
+ "Shootings: {0} reports in November. {1} this year. |other,one": {
+  "back": "Shootings: {0} reports in November. {1} this year.",
+  "created": "2026-12-10",
+  "en": "Shootings: {0} reports in November. {1} this year.",
+  "example": "Shootings: 0 reports in November. 1 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Tiroteos: {0} informes en noviembre. {1} este año."
+ },
+ "Shootings: {0} reports in November. {1} this year. |other,other": {
+  "back": "Shootings: {0} reports in November. {1} this year.",
+  "created": "2026-12-10",
+  "en": "Shootings: {0} reports in November. {1} this year.",
+  "example": "Shootings: 0 reports in November. 9 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Tiroteos: {0} informes en noviembre. {1} este año."
  },
  "Shootings: {0} reports in October. {1} this year. |other,one": {
   "back": "Shootings: {0} reports in October. {1} this year.",
@@ -538,6 +844,42 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Tiroteos: {0} informes en septiembre. {1} este año."
+ },
+ "Stolen vehicles: {0} report in November. {1} this year, compared with {2} by this time last year. |one,other,other": {
+  "back": "Stolen vehicles: {0} report in November. {1} this year, compared to {2} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} report in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Stolen vehicles: 1 report in November. 4 this year, compared with 11 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Vehículos robados: {0} informe en noviembre. {1} este año, en comparación con {2} por estas fechas del año pasado."
+ },
+ "Stolen vehicles: {0} report in November. {1} this year, down {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Stolen vehicles: {0} report in November. {1} this year, down {2}% compared to {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} report in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 1 report in November. 30 this year, down 21% from 38 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Vehículos robados: {0} informe en noviembre. {1} este año, por debajo {2}% respecto a {3} por estas fechas del año pasado."
+ },
+ "Stolen vehicles: {0} report in November. {1} this year, the same as by this time last year. |one,other": {
+  "back": "Stolen vehicles: {0} report in November. {1} this year, just like around this time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} report in November. {1} this year, the same as by this time last year.",
+  "example": "Stolen vehicles: 1 report in November. 12 this year, the same as by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Vehículos robados: {0} informe en noviembre. {1} este año, igual que por estas fechas del año pasado."
+ },
+ "Stolen vehicles: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Stolen vehicles: {0} report in November. {1} this year, {2}% above {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 1 report in November. 62 this year, up 19% from 52 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Vehículos robados: {0} informe en noviembre. {1} este año, {2}% por encima de {3} por estas fechas del año pasado."
  },
  "Stolen vehicles: {0} report in October. {1} this year, compared with {2} by this time last year. |one,other,other": {
   "back": "Stolen vehicles: {0} report in October. {1} this year, compared to {2} at this time last year.",
@@ -592,6 +934,60 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Vehículos robados: {0} informe en septiembre. {1} este año, {2}% más que {3} por estas fechas del año pasado."
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, compared with {2} by this time last year. |other,other,other": {
+  "back": "Stolen vehicles: {0} reports in November. {1} this year, compared to {2} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Stolen vehicles: 0 reports in November. 6 this year, compared with 11 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Vehículos robados: {0} informes en noviembre. {1} este año, en comparación con {2} por estas fechas del año pasado."
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,one,other": {
+  "back": "Stolen vehicles: {0} reports in November. {1} this year, down {2}% compared to {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 2 reports in November. 69 this year, down 1% from 70 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Vehículos robados: {0} informes en noviembre. {1} este año, por debajo de {2}% respecto a {3} por estas fechas del año pasado."
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Stolen vehicles: {0} reports in November. {1} this year, down {2}% compared to {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 0 reports in November. 14 this year, down 42% from 24 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Vehículos robados: {0} informes en noviembre. {1} este año, por debajo de {2}% respecto a {3} por estas fechas del año pasado."
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, the same as by this time last year. |other,other": {
+  "back": "Stolen vehicles: {0} reports in November. {1} this year, just like around this time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, the same as by this time last year.",
+  "example": "Stolen vehicles: 2 reports in November. 16 this year, the same as by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Vehículos robados: {0} informes en noviembre. {1} este año, igual que por estas fechas del año pasado."
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,one,other": {
+  "back": "Stolen vehicles: {0} reports in November. {1} this year, an increase of {2}% compared to {3} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 12 reports in November. 170 this year, up 1% from 168 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Vehículos robados: {0} informes en noviembre. {1} este año, un aumento {2}% respecto a {3} por estas fechas del año pasado."
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Stolen vehicles: {0} reports in November. {1} this year, a {2}% increase compared to {3} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 3 reports in November. 38 this year, up 27% from 30 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Vehículos robados: {0} informes en noviembre. {1} este año, un aumento {2}% respecto a {3} por estas fechas del año pasado."
  },
  "Stolen vehicles: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Stolen vehicles: {0} reports in October. {1} this year, compared to {2} at this time last year.",
@@ -665,6 +1061,33 @@
   "status": "machine",
   "tr": "Vehículos robados: {0} informes en septiembre. {1} este año, {2}% más que {3} por estas fechas del año pasado."
  },
+ "Theft from vehicles: {0} report in November. {1} this year, compared with {2} by this time last year. |one,other,other": {
+  "back": "Vehicle thefts: {0} report in November. {1} this year, compared to {2} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} report in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Theft from vehicles: 1 report in November. 17 this year, compared with 8 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos en vehículos: {0} informe en noviembre. {1} este año, en comparación con {2} por estas fechas del año pasado."
+ },
+ "Theft from vehicles: {0} report in November. {1} this year, down {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Vehicle thefts: {0} report in November. {1} this year, down {2}% compared to {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} report in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 1 report in November. 19 this year, down 42% from 33 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos en vehículos: {0} informe en noviembre. {1} este año, por debajo {2}% respecto a {3} por estas fechas del año pasado."
+ },
+ "Theft from vehicles: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Vehicle thefts: {0} report in November. {1} this year, {2}% above {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 1 report in November. 31 this year, up 15% from 27 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos en vehículos: {0} informe en noviembre. {1} este año, {2}% por encima de {3} por estas fechas del año pasado."
+ },
  "Theft from vehicles: {0} report in October. {1} this year, compared with {2} by this time last year. |one,other,other": {
   "back": "Vehicle thefts: {0} report in October. {1} this year, compared to {2} at this time last year.",
   "created": "2026-11-13",
@@ -727,6 +1150,42 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Robos en vehículos: {0} informe en septiembre. {1} este año, {2}% más que {3} por estas fechas del año pasado."
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, compared with {2} by this time last year. |other,other,other": {
+  "back": "Vehicle thefts: {0} reports in November. {1} this year, compared to {2} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Theft from vehicles: 0 reports in November. 8 this year, compared with 9 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos en vehículos: {0} informes en noviembre. {1} este año, en comparación con {2} por estas fechas del año pasado."
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Vehicle thefts: {0} reports in November. {1} this year, down {2}% compared to {3} at this time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 2 reports in November. 11 this year, down 27% from 15 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos en vehículos: {0} informes en noviembre. {1} este año, por debajo de {2}% respecto a {3} por estas fechas del año pasado."
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, the same as by this time last year. |other,other": {
+  "back": "Vehicle thefts: {0} reports in November. {1} this year, the same as around this time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, the same as by this time last year.",
+  "example": "Theft from vehicles: 2 reports in November. 38 this year, the same as by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos en vehículos: {0} informes en noviembre. {1} este año, igual que por estas fechas del año pasado."
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Vehicle thefts: {0} reports in November. {1} this year, an increase of {2}% compared to {3} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 5 reports in November. 47 this year, up 38% from 34 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Robos en vehículos: {0} informes en noviembre. {1} este año, un aumento {2}% respecto a {3} por estas fechas del año pasado."
  },
  "Theft from vehicles: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Vehicle thefts: {0} reports in October. {1} this year, compared to {2} at this time last year.",
@@ -800,6 +1259,24 @@
   "status": "machine",
   "tr": "Robos en vehículos: {0} informes en septiembre. {1} este año, {2}% más que {3} por estas fechas del año pasado."
  },
+ "Thefts over $5,000: {0} report in November. {1} this year, compared with {2} by this time last year. |one,other,other": {
+  "back": "Thefts over $5,000: {0} report in November. {1} this year, compared to {2} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Thefts over $5,000: {0} report in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Thefts over $5,000: 1 report in November. 4 this year, compared with 2 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Hurtos de más de $5,000: {0} informe en noviembre. {1} este año, en comparación con {2} por estas fechas del año pasado."
+ },
+ "Thefts over $5,000: {0} report in November. {1} this year, down {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Thefts over $5,000: {0} report in November. {1} this year, down {2}% compared to {3} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Thefts over $5,000: {0} report in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Thefts over $5,000: 1 report in November. 11 this year, down 21% from 14 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Hurtos de más de $5,000: {0} informe en noviembre. {1} este año, por debajo {2}% respecto a {3} por estas fechas del año pasado."
+ },
  "Thefts over $5,000: {0} report in October. {1} this year, compared with {2} by this time last year. |one,other,other": {
   "back": "Thefts over $5,000: {0} report in October. {1} this year, compared to {2} at this time last year.",
   "created": "2026-11-13",
@@ -817,6 +1294,42 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Hurtos de más de $5,000: {0} informe en octubre. {1} este año, {2}% menos que {3} por estas fechas el año pasado."
+ },
+ "Thefts over $5,000: {0} reports in November. {1} this year, compared with {2} by this time last year. |other,other,other": {
+  "back": "Thefts over $5,000: {0} reports in November. {1} this year, compared to {2} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Thefts over $5,000: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Thefts over $5,000: 2 reports in November. 8 this year, compared with 4 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Hurtos de más de $5,000: {0} informes en noviembre. {1} este año, en comparación con {2} por estas fechas del año pasado."
+ },
+ "Thefts over $5,000: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Thefts over $5,000: {0} reports in November. {1} this year, down {2}% from {3} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Thefts over $5,000: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Thefts over $5,000: 2 reports in November. 12 this year, down 61% from 31 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Hurtos de más de $5,000: {0} informes en noviembre. {1} este año, por debajo de {2}% respecto a {3} por estas fechas del año pasado."
+ },
+ "Thefts over $5,000: {0} reports in November. {1} this year, the same as by this time last year. |other,other": {
+  "back": "Thefts over $5,000: {0} reports in November. {1} this year, same as around this time last year.",
+  "created": "2026-12-10",
+  "en": "Thefts over $5,000: {0} reports in November. {1} this year, the same as by this time last year.",
+  "example": "Thefts over $5,000: 3 reports in November. 13 this year, the same as by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Hurtos de más de $5,000: {0} informes en noviembre. {1} este año, igual que por estas fechas del año pasado."
+ },
+ "Thefts over $5,000: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Thefts over $5,000: {0} reports in November. {1} this year, a {2}% increase from {3} around this time last year.",
+  "created": "2026-12-10",
+  "en": "Thefts over $5,000: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Thefts over $5,000: 3 reports in November. 19 this year, up 6% from 18 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Hurtos de más de $5,000: {0} informes en noviembre. {1} este año, un aumento {2}% respecto a {3} por estas fechas del año pasado."
  },
  "Thefts over $5,000: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Thefts over $5,000: {0} reports in October. {1} this year, compared to {2} this time last year.",
@@ -844,6 +1357,24 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "Hurtos de más de $5,000: {0} informes en octubre. {1} este año, {2}% más que {3} por estas fechas el año pasado."
+ },
+ "There were no reports to police in {name} in November in the categories we track. A report to police does not mean anyone was charged. |": {
+  "back": "There were no police reports in {name} in November in the categories we tracked. A police report does not mean no one has been charged.",
+  "created": "2026-12-10",
+  "en": "There were no reports to police in {name} in November in the categories we track. A report to police does not mean anyone was charged.",
+  "example": "There were no reports to police in Beechborough-Greenbrook in November in the categories we track. A report to police does not mean anyone was charged.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "No hubo denuncias a la policía en {name} en noviembre en las categorías que rastreamos. Una denuncia a la policía no significa que se haya acusado a nadie."
+ },
+ "{name}: safety update for November {0} |other": {
+  "back": "{name}: Security Update for November {0}",
+  "created": "2026-12-10",
+  "en": "{name}: safety update for November {0}",
+  "example": "Beechborough-Greenbrook: safety update for November 2026",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "{name}: actualización de seguridad para noviembre {0}"
  },
  "{name}: safety update for October {0} |other": {
   "back": "{name}: Security Update for October {0}",

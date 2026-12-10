@@ -79,7 +79,14 @@ cp -R "$SITE"/. "$WORK"/
   git init -q -b main
   # same GitHub account as this checkout, for a global git hook that asks for one (git account), if used here
   ACCOUNT=$(git -C ../.. config --local account.owner || true)
-  if [ -n "$ACCOUNT" ] && command -v git-account >/dev/null; then git account "$ACCOUNT" >/dev/null; fi
+  if [ -n "$ACCOUNT" ] && command -v git-account >/dev/null; then
+    git account "$ACCOUNT" >/dev/null
+    # commit as the identity that account uses now (the hook checks it), not the one this checkout had before
+    NAME=$(git config --local user.name || echo "$NAME"); EMAIL=$(git config --local user.email || echo "$EMAIL")
+  fi
+  # build on the live version (when there is one): the push is then an ordinary update, the site keeps a
+  # month-by-month history, and pre-push hooks that check "what's new since the remote" can see the remote
+  if git fetch -q --depth 1 "$REMOTE" main 2>/dev/null; then git reset -q --soft FETCH_HEAD; fi
   git add -A
   git -c user.name="$NAME" -c user.email="$EMAIL" commit -q -m "Publish site $(date +%Y-%m-%d)"
   git push -q --force "$REMOTE" main

@@ -1153,6 +1153,31 @@ def test_static_public_site(client, monkeypatch, tmp_path):
     assert client.get("/public").headers["x-frame-options"] == "DENY"
 
 
+def test_site_build_links_only_the_languages_it_planned(client, monkeypatch, tmp_path):
+    """A language that turns up after the planning pass (translation memory filled in by other
+    neighbourhoods' translations) is not linked: its page was never built (Dec 2026 build failure)."""
+    import importlib.util
+
+    from app import auto
+    real, calls = auto.build, {"n": 0}
+
+    def growing(hood, month=None, translate_missing=None):
+        calls["n"] += 1
+        rec = real(hood, month=month, translate_missing=translate_missing)
+        if calls["n"] > 1:
+            rec["languages"] = rec["languages"] + ["es"]
+        return rec
+    monkeypatch.setattr(auto, "build", growing)
+    spec = importlib.util.spec_from_file_location("bps", Path(__file__).resolve().parent.parent / "scripts" / "build_public_site.py")
+    bps = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(bps)
+    res = bps.build(tmp_path / "site", hoods="055", base_url="https://example.org/nb/")
+    assert res["automatic"] == 1 and calls["n"] > 1
+    profile = (tmp_path / "site" / "neighbourhoods" / "055.html").read_text(encoding="utf-8")
+    assert "/es.html" not in profile and "auto-055" in profile
+    assert auto.build is growing  # the build put the builder back
+
+
 def test_impact_page_counts_from_records(client, monkeypatch):
     from app import impact
     monkeypatch.setattr(llm, "complete", urdu_translator)

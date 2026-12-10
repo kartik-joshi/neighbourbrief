@@ -17,6 +17,33 @@
   "status": "machine",
   "tr": "袭击：{0}十月的报告。{1}今年，比去年同期的{3}增加了{2}%。"
  },
+ "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Attacks: {0} reported in November. {1} this year, down {2}% from {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Assaults: 4 reports in November. 96 this year, down 3% from 99 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "袭击：{0}报告在十一月。{1}今年，比去年同期的{3}下降了{2}%。"
+ },
+ "Assaults: {0} reports in November. {1} this year, the same as by this time last year. |other,other": {
+  "back": "Attack: {0} reported in November. {1} this year, just like this time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, the same as by this time last year.",
+  "example": "Assaults: 7 reports in November. 87 this year, the same as by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "袭击： {0} 报告在十一月。 {1} 今年，和去年这个时候一样。"
+ },
+ "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Attacks: {0} reported in November. {1} this year, a {2}% increase compared to {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Assaults: 2 reports in November. 24 this year, up 26% from 19 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "袭击：{0}报告于十一月。{1}今年，比去年同期的{3}增加了{2}%。"
+ },
  "Assaults: {0} reports in October. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
   "back": "Attack: October {0} report. This year is {1}, down {2}% from {3} in the same period last year.",
   "created": "2026-11-13",
@@ -71,6 +98,15 @@
   "status": "machine",
   "tr": "袭击：{0}报告在九月。{1}今年，比去年同期的{3}增加了{2}%。"
  },
+ "Bike thefts: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Bicycle theft: {0} report to be released in November. {1} This year, this is a {2}% increase compared to {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Bike thefts: 1 report in November. 25 this year, up 39% from 18 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "自行车被盗：{0}报告将于十一月发布。{1}今年，比去年同期的{3}增长了{2}%。"
+ },
  "Bike thefts: {0} report in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Bicycle theft: Report from October {0}. This year, {1}, compared to {2} last year.",
   "created": "2026-11-13",
@@ -88,6 +124,33 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "自行车被盗： {0} 九月的报告。今年 {1} ，相比去年同期的 {2} 。"
+ },
+ "Bike thefts: {0} reports in November. {1} this year, compared with {2} by this time last year. |other,other,other": {
+  "back": "Bicycle thefts: {0} reported in November. {1} this year, compared to {2} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Bike thefts: 2 reports in November. 10 this year, compared with 6 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "自行车被盗： {0} 报告在十一月。今年 {1} ，而去年同期 {2} 。"
+ },
+ "Bike thefts: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Bicycle theft: {0} reports in November. {1} this year, down {2}% from {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Bike thefts: 3 reports in November. 58 this year, down 9% from 64 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "自行车被盗：{0}报告在十一月。{1}今年，比去年同期的{3}下降了{2}%。"
+ },
+ "Bike thefts: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Bicycle thefts: {0} reported in November. {1} this year, an increase of {2}% compared to {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Bike thefts: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Bike thefts: 3 reports in November. 54 this year, up 15% from 47 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "自行车被盗：{0}报告于十一月。{1}今年，比去年同期的{3}增加了{2}%。"
  },
  "Bike thefts: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Bicycle theft: {0} reported in October. {1} this year, compared to {2} in the same period last year.",
@@ -143,6 +206,15 @@
   "status": "machine",
   "tr": "自行车被盗：{0}报告在九月。{1}今年，比去年同期的{3}增加了{2}%。"
  },
+ "Break-ins: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Burglary: {0} report will be released in November. This year, {1} is a {2}% increase from {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Break-ins: 1 report in November. 71 this year, up 58% from 45 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "入室盗窃：{0}报告将于十一月发布。{1}今年，比去年同期的{3}增长了{2}%。"
+ },
  "Break-ins: {0} report in October. {1} this year, the same as by this time last year. |other,other": {
   "back": "Burglary: {0} Report released in October. {1} This year, just like around this time last year.",
   "created": "2026-11-13",
@@ -187,6 +259,33 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "入室盗窃：{0}九月的报告。{1}今年，比去年同期的{3}增加了{2}%。"
+ },
+ "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Burglary: {0} reports in November. {1} this year, down {2}% from {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Break-ins: 4 reports in November. 34 this year, down 24% from 45 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "入室盗窃：{0}报告在十一月。{1}今年，比去年同期的{3}下降了{2}%。"
+ },
+ "Break-ins: {0} reports in November. {1} this year, the same as by this time last year. |other,other": {
+  "back": "Burglary: {0} reported in November. {1} this year, just like this time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, the same as by this time last year.",
+  "example": "Break-ins: 2 reports in November. 86 this year, the same as by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "入室盗窃： {0} 报告在十一月。 {1} 今年，和去年这个时候一样。"
+ },
+ "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Burglary: {0} reported in November. {1} this year, a {2}% increase from {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Break-ins: 2 reports in November. 65 this year, up 67% from 39 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "入室盗窃：{0}报告于十一月。{1}今年，比去年同期的{3}增加了{2}%。"
  },
  "Break-ins: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Burglary: {0} reported in October. {1} this year, compared to {2} in the same period last year.",
@@ -251,6 +350,15 @@
   "status": "machine",
   "tr": "入室盗窃：{0}报告在九月。{1}今年，比去年同期的{3}增加了{2}%。"
  },
+ "Homicides: {0} report in November. {1} this year. |other,other": {
+  "back": "Homicide: {0} Report will be submitted in November. {1} This year.",
+  "created": "2026-12-10",
+  "en": "Homicides: {0} report in November. {1} this year.",
+  "example": "Homicides: 1 report in November. 2 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "凶杀： {0} 报告将在十一月提交。 {1} 今年。"
+ },
  "Homicides: {0} reports in October. {1} this year. |other,other": {
   "back": "Homicide: {0} Report will be released in October. {1} This year.",
   "created": "2026-11-13",
@@ -268,6 +376,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "凶杀： {0} 报告将在九月发布。 {1} 今年。"
+ },
+ "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |other": {
+  "back": "Last November, police received {0} reports from {name}. Reporting to the police does not mean someone is being prosecuted.",
+  "created": "2026-12-10",
+  "en": "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged.",
+  "example": "In November, there were 10 reports to police in Bridle Path-Sunnybrook-York Mills. A report to police does not mean anyone was charged.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "去年十一月，警方收到了 {0} 起报案， {name}年。向警方举报并不意味着有人被起诉。"
  },
  "In October, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |other": {
   "back": "Last October, police received {0} reports from {name} this year. Reporting to the police does not mean someone is being prosecuted.",
@@ -295,6 +412,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "有问题吗？请与下方列出的社区官员联系。紧急情况下，请拨打 {0}。"
+ },
+ "Robberies: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Robbery: {0} report will be released in November. {1} this year, up {2}% from {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Robberies: 1 report in November. 27 this year, up 17% from 23 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "抢劫：{0}报告将于十一月发布。{1}今年，比去年同期的{3}增长了{2}%。"
  },
  "Robberies: {0} report in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": null,
@@ -331,6 +457,42 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "抢劫：{0}九月的报告。{1}今年，比去年同期的{3}下降了{2}%。"
+ },
+ "Robberies: {0} reports in November. {1} this year, compared with {2} by this time last year. |other,other,other": {
+  "back": "Robbery: {0} reported in November. {1} this year, compared to {2} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Robberies: 0 reports in November. 3 this year, compared with 10 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "抢劫： {0} 报告在十一月。今年 {1} ，而去年同期 {2} 。"
+ },
+ "Robberies: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Robbery: {0} reports in November. {1} this year, down {2}% from {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Robberies: 2 reports in November. 12 this year, down 14% from 14 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "抢劫：{0}报告在十一月。{1}今年，比去年同期的{3}下降了{2}%。"
+ },
+ "Robberies: {0} reports in November. {1} this year, the same as by this time last year. |other,other": {
+  "back": "Robbery: {0} reported in November. {1} this year, just like this time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} reports in November. {1} this year, the same as by this time last year.",
+  "example": "Robberies: 4 reports in November. 14 this year, the same as by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "抢劫： {0} 报告在十一月。 {1} 今年，和去年这个时候一样。"
+ },
+ "Robberies: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Robbery: {0} reported in November. {1} this year, a {2}% increase compared to {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Robberies: 3 reports in November. 11 this year, up 10% from 10 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "抢劫：{0}报告于十一月。{1}今年，比去年同期的{3}增加了{2}%。"
  },
  "Robberies: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Robbery: {0} reports in October. {1} this year, compared to {2} in the same period last year.",
@@ -377,6 +539,15 @@
   "status": "machine",
   "tr": "抢劫：{0}报告在九月。{1}今年，比去年同期的{3}增加了{2}%。"
  },
+ "Shootings: {0} report in November. {1} this year. |other,other": {
+  "back": "Shooting: {0} Report to be submitted in November. {1} This year.",
+  "created": "2026-12-10",
+  "en": "Shootings: {0} report in November. {1} this year.",
+  "example": "Shootings: 1 report in November. 4 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "枪击： {0} 报告将在十一月提交。 {1} 今年。"
+ },
  "Shootings: {0} report in October. {1} this year. |other,other": {
   "back": "Shooting: {0} October report. {1} This year.",
   "created": "2026-11-13",
@@ -394,6 +565,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "枪击： {0} 九月的报告。今年 {1} 。"
+ },
+ "Shootings: {0} reports in November. {1} this year. |other,other": {
+  "back": "Shooting: {0} The report will be released in November. {1} this year.",
+  "created": "2026-12-10",
+  "en": "Shootings: {0} reports in November. {1} this year.",
+  "example": "Shootings: 0 reports in November. 2 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "枪击： {0} 报告将于十一月发布。 {1} 今年。"
  },
  "Shootings: {0} reports in October. {1} this year. |other,other": {
   "back": "Shooting: {0} Report will be released in October. {1} This year.",
@@ -467,6 +647,33 @@
   "status": "machine",
   "tr": "汽车被盗：{0}九月的报告。{1}今年，比去年同期的{3}增加了{2}%。"
  },
+ "Stolen vehicles: {0} reports in November. {1} this year, compared with {2} by this time last year. |other,other,other": {
+  "back": "Car thefts: {0} reported in November. {1} this year, compared to {2} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Stolen vehicles: 0 reports in November. 6 this year, compared with 10 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "汽车被盗： {0} 报告在十一月。今年 {1} ，而去年同期 {2} 。"
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Car theft: {0} reported in November. {1} this year, down {2}% from {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 0 reports in November. 23 this year, down 36% from 36 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "汽车被盗：{0}报告在十一月。{1}今年，比去年同期的{3}下降了{2}%。"
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Car thefts: {0} reported in November. {1} this year, an increase of {2}% compared to {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 2 reports in November. 50 this year, up 19% from 42 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "汽车被盗：{0}报告于十一月。{1}今年，比去年同期的{3}增加了{2}%。"
+ },
  "Stolen vehicles: {0} reports in October. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
   "back": "Car theft: October {0} report. This year it was {1}, down {2}% from {3} in the same period last year.",
   "created": "2026-11-13",
@@ -530,6 +737,15 @@
   "status": "machine",
   "tr": "汽车被盗：{0}报告在九月。{1}今年，比去年同期的{3}增加了{2}%。"
  },
+ "Theft from vehicles: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Stolen property inside the car: {0} report to be released in November. {1} this year, a {2}% increase compared to {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 1 report in November. 23 this year, up 44% from 16 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "车内财物被盗：{0}报告将于十一月发布。{1}今年，比去年同期的{3}增长了{2}%。"
+ },
  "Theft from vehicles: {0} report in October. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
   "back": "Stolen belongings inside cars: report from October {0}. {1} This year, it has decreased by {2}% compared to {3} in the same period last year.",
   "created": "2026-11-14",
@@ -556,6 +772,33 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "车内财物被盗：{0}九月的报告。{1}今年，比去年同期的{3}增加了{2}%。"
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Theft of property inside cars: {0} reports in November. {1} this year, a {2}% decrease compared to {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 3 reports in November. 19 this year, down 24% from 25 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "车内财物被盗：{0}报告在十一月。{1}今年，比去年同期的{3}下降了{2}%。"
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, the same as by this time last year. |other,other": {
+  "back": "Theft of property inside the car: {0} reported in November. {1} This year, just like this time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, the same as by this time last year.",
+  "example": "Theft from vehicles: 2 reports in November. 19 this year, the same as by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "车内财物被盗： {0} 报告在十一月。 {1} 今年，和去年这个时候一样。"
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Stolen property inside vehicles: {0} reported in November. {1} this year, an increase of {2}% compared to {3} in the same period last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 8 reports in November. 75 this year, up 29% from 58 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "车内财物被盗：{0}报告于十一月。{1}今年，比去年同期的{3}增加了{2}%。"
  },
  "Theft from vehicles: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Stolen belongings inside vehicles: {0} reported in October. {1} this year, compared to {2} in the same period last year.",
@@ -619,6 +862,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "车内财物被盗：{0}报告在九月。{1}今年，比去年同期的{3}增加了{2}%。"
+ },
+ "There were no reports to police in {name} in November in the categories we track. A report to police does not mean anyone was charged. |": {
+  "back": "In the categories we tracked, {name} did not report to the police in November. Reporting to the police does not mean someone is being prosecuted.",
+  "created": "2026-12-10",
+  "en": "There were no reports to police in {name} in November in the categories we track. A report to police does not mean anyone was charged.",
+  "example": "There were no reports to police in Bayview Woods-Steeles in November in the categories we track. A report to police does not mean anyone was charged.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "在我们追踪的类别中，十一月 {name} 没有报警。向警方举报并不意味着有人被起诉。"
  },
  "There were no reports to police in {name} in October in the categories we track. A report to police does not mean anyone was charged. |": {
   "back": "Among the categories we tracked, {name} did not report to the police in October. Reporting to the police does not mean someone is being prosecuted.",

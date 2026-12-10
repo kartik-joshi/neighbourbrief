@@ -107,6 +107,7 @@ def build(out: Path, hoods: str = "published", base_url: str = "", auto_bulletin
     autos = []  # automatic bulletins where no officer bulletin covers the profile's month
     if auto_bulletins:
         from app import auto
+        auto.build = getattr(auto.build, "__wrapped_original__", auto.build)  # an earlier build that stopped early
         for hid in hood_ids:
             try:
                 rec = auto.build(hid)  # translates (Azure) and checks once; cached for the pages below
@@ -119,6 +120,20 @@ def build(out: Path, hoods: str = "published", base_url: str = "", auto_bulletin
         # pages below show only the translations made above: a language that failed here (e.g. Azure's
         # rate limit) and succeeded on a later try would be linked from a profile without its page built
         auto.can_translate_now = lambda: False
+        # ...and the same for the translation memory: languages translated above add sentences to it, so a
+        # later page could assemble a language this pass left out (seen: an unbuilt Spanish page linked from
+        # a profile). Pages get exactly the bulletins and languages planned here.
+        planned = {a["id"]: set(a["codes"]) for a in autos}
+        unfrozen = auto.build
+
+        def planned_build(hood, month=None, translate_missing=None):
+            rec = unfrozen(hood, month=month, translate_missing=False)
+            if rec["id"] not in planned:
+                raise LookupError(f"{rec['id']} is not part of this build")
+            rec["languages"] = [c for c in rec["languages"] if c in planned[rec["id"]]]
+            return rec
+        planned_build.__wrapped_original__ = unfrozen
+        auto.build = planned_build
     for b in bulletins + autos:
         for c in b["codes"]:
             pages[f"bulletins/{b['id']}/{c}.html"] = f"/bulletin/{b['id']}/{c}"
@@ -170,6 +185,9 @@ def build(out: Path, hoods: str = "published", base_url: str = "", auto_bulletin
         "Toronto data). Not affiliated with or endorsed by the Toronto Police Service or the City of Toronto.\n"
         "Third-party software notices: static/vendor/THIRD_PARTY_NOTICES.txt\n",
         encoding="utf-8")
+    if auto_bulletins:
+        from app import auto
+        auto.build = getattr(auto.build, "__wrapped_original__", auto.build)
     return {"files": len(list(out.rglob("*"))), "bulletins": len(bulletins), "automatic": len(autos), "profiles": len(hood_ids) - len(skipped),
             "skipped": skipped}
 

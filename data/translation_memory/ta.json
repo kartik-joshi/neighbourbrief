@@ -1,4 +1,13 @@
 {
+ "Assaults: {0} report in November. {1} this year, down {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Attacks: {0} report in November. {1} This year, this year is {2}% lower than the {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} report in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Assaults: 1 report in November. 46 this year, down 26% from 62 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "தாக்குதல்கள்: நவம்பரில் {0} அறிக்கை. {1} இந்த ஆண்டு, கடந்த ஆண்டு இதே நேரத்தில் {3} இருந்ததைவிட {2}% குறைந்துள்ளது."
+ },
  "Assaults: {0} report in October. {1} this year, up {2}% from {3} by this time last year. |one,other,one,other": {
   "back": "Attacks: {0} report in October. {1} This year, {3} was {2}% at the same time last year.",
   "created": "2026-11-13",
@@ -7,6 +16,33 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "தாக்குதல்கள்: அக்டோபரில் {0} அறிக்கை. {1} இந்த ஆண்டு, கடந்த ஆண்டு இதே நேரத்தில் {3} {2}% ஆக இருந்தது."
+ },
+ "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,one,other": {
+  "back": "Attacks: Reports are issued on November {0}. This year, {1} are down {2}% compared to {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Assaults: 5 reports in November. 85 this year, down 1% from 86 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "தாக்குதல்கள்: {0} நவம்பரில் அறிக்கைகள் அளிக்கின்றன. இந்த ஆண்டு {1}, கடந்த ஆண்டு இதே நேரத்தில் {3} இருந்ததைவிட {2}% குறைந்துள்ளது."
+ },
+ "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Attacks: Reports are issued on November {0}. This year, {1} are down {2}% from {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Assaults: 5 reports in November. 87 this year, down 3% from 90 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "தாக்குதல்கள்: {0} நவம்பரில் அறிக்கைகள் அளிக்கின்றன. இந்த ஆண்டு {1}, கடந்த ஆண்டு இதே நேரத்தில் {3} இருந்ததைவிட {2}% குறைந்துள்ளது."
+ },
+ "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Attacks: {0} reports on November. This year, {1} are up {2}% from {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Assaults: 37 reports in November. 344 this year, up 2% from 336 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "தாக்குதல்கள்: {0} நவம்பரில் அறிக்கைகள் அளிக்கின்றன. இந்த ஆண்டில் {1}, கடந்த ஆண்டு இதே நேரத்தில் {3} இருந்ததைவிட {2}% அதிகரித்துள்ளது."
  },
  "Assaults: {0} reports in October. {1} this year, down {2}% from {3} by this time last year. |other,other,one,other": {
   "back": "Attacks: {0} reports in October. {1} this year, down {3} by {2}% at the same time last year.",
@@ -161,6 +197,33 @@
   "status": "machine",
   "tr": "வீடு உடைப்புகள்: செப்டம்பரில் {0} அறிக்கை. {1} இந்த ஆண்டு, கடந்த ஆண்டு இதே நேரத்தில் {3} இலிருந்து {2}% அதிகரித்துள்ளது."
  },
+ "Break-ins: {0} reports in November. {1} this year, compared with {2} by this time last year. |other,other,other": {
+  "back": "House break-ins: Reports are issued on November {0}. Compared to {1} this year and {2} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Break-ins: 2 reports in November. 18 this year, compared with 9 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "வீடு உடைப்புகள்: {0} நவம்பரில் அறிக்கைகள் அளிக்கின்றன. இந்த ஆண்டில் {1} , கடந்த ஆண்டு இதே நேரத்தில் {2} இருந்ததை ஒப்பிடுகையில்."
+ },
+ "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "House breaks: Reports are issued on November {0}. This year, {1} are down {2}% compared to {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Break-ins: 5 reports in November. 51 this year, down 11% from 57 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "வீடு உடைப்புகள்: {0} நவம்பரில் அறிக்கைகள் அளிக்கின்றன. இந்த ஆண்டு {1}, கடந்த ஆண்டு இதே நேரத்தில் {3} இருந்ததைவிட {2}% குறைந்துள்ளது."
+ },
+ "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "House breaks: Reports are issued on November {0}. This year, {1} are up {2}% compared to {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Break-ins: 2 reports in November. 14 this year, up 17% from 12 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "வீடு உடைப்புகள்: {0} நவம்பரில் அறிக்கைகள் அளிக்கின்றன. இந்த ஆண்டில் {1}, கடந்த ஆண்டு இதே நேரத்தில் {3} இருந்ததைவிட {2}% அதிகரித்துள்ளது."
+ },
  "Break-ins: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "House breakdowns: {0} reports in October. {1} this year compared to {2} at the same time last year.",
   "created": "2026-11-13",
@@ -233,6 +296,15 @@
   "status": "machine",
   "tr": "வீடு உடைப்புகள்: செப்டம்பரில் {0} அறிக்கைகள். {1} இந்த ஆண்டு, கடந்த ஆண்டு இதே நேரத்தில் {3} இல் இருந்து {2}% அதிகமாகும்."
  },
+ "Homicides: {0} report in November. {1} this year. |one,other": {
+  "back": "Murders: {0} report in November. This year, {1}.",
+  "created": "2026-12-10",
+  "en": "Homicides: {0} report in November. {1} this year.",
+  "example": "Homicides: 1 report in November. 2 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "கொலைகள்: நவம்பரில் {0} அறிக்கை. இந்த ஆண்டில் {1} ."
+ },
  "Homicides: {0} reports in October. {1} this year. |other,one": {
   "back": "Homicides: {0} reports in October. {1} this year.",
   "created": "2026-11-13",
@@ -250,6 +322,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "கொலைகள்: செப்டம்பரில் {0} அறிக்கைகள். இந்த ஆண்டு {1} ."
+ },
+ "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |other": {
+  "back": "In November, police received {0} complaints in {name}. Reporting to the police does not mean no one has been charged.",
+  "created": "2026-12-10",
+  "en": "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged.",
+  "example": "In November, there were 5 reports to police in Bendale South. A report to police does not mean anyone was charged.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "நவம்பரில், {name}இல் போலீசாருக்கு {0} புகார்கள் வந்தன. போலீசாருக்கு புகார் அளித்தால் யாரும் குற்றம்சாட்டப்படவில்லை என்று அர்த்தம் அல்ல."
  },
  "In October, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |other": {
   "back": "In October, the police had {0} complaints in {name}. A complaint to the police does not mean that anyone has been charged.",
@@ -287,6 +368,24 @@
   "status": "machine",
   "tr": "கேள்விகள்? கீழே பட்டியலிடப்பட்டுள்ள உங்கள் அண்டை சமூக அதிகாரிகளுடன் பேசுங்கள். அவசரகாலத்தில், {0}அழைக்கவும்."
  },
+ "Robberies: {0} report in November. {1} this year, compared with {2} by this time last year. |one,other,other": {
+  "back": "Robberies: Report on November {0}. Compared to {1} this year and {2} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} report in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Robberies: 1 report in November. 6 this year, compared with 8 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "கொள்ளைகள்: {0} நவம்பரில் அறிக்கை. இந்த ஆண்டில் {1} , கடந்த ஆண்டு இதே நேரத்தில் {2} இருந்ததை ஒப்பிடுகையில்."
+ },
+ "Robberies: {0} report in November. {1} this year, down {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Robberies: {0} report in November. {1} This year, this year, compared to {3} at the same time last year, is {2}%.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} report in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Robberies: 1 report in November. 10 this year, down 33% from 15 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "கொள்ளைகள்: நவம்பரில் {0} அறிக்கை. {1} இந்த ஆண்டு, கடந்த ஆண்டு இதே நேரத்தில் {3} இருந்ததைவிட {2}% குறைந்துள்ளது."
+ },
  "Robberies: {0} report in October. {1} this year, up {2}% from {3} by this time last year. |one,other,other,other": {
   "back": "Robberies: {0} report in October. {1} This year, {3} was {2}% at the same time last year.",
   "created": "2026-11-13",
@@ -313,6 +412,24 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "கொள்ளைகள்: செப்டம்பரில் {0} அறிக்கை. {1} இந்த ஆண்டு, கடந்த ஆண்டு இதே நேரத்தில் {3} {2}% குறைந்துள்ளது."
+ },
+ "Robberies: {0} reports in November. {1} this year, compared with {2} by this time last year. |other,other,other": {
+  "back": "Robberies: Reports are issued on November {0}. Compared to {1} this year and {2} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Robberies: 3 reports in November. 11 this year, compared with 8 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "கொள்ளைகள்: {0} நவம்பரில் அறிக்கைகள் அளிக்கின்றன. இந்த ஆண்டில் {1} , கடந்த ஆண்டு இதே நேரத்தில் {2} இருந்ததை ஒப்பிடுகையில்."
+ },
+ "Robberies: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Robberies: Reports are issued on November {0}. This year, {1} are down {2}% compared to {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Robberies: 3 reports in November. 26 this year, down 26% from 35 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "கொள்ளைகள்: {0} நவம்பரில் அறிக்கைகள் அளிக்கின்றன. இந்த ஆண்டு {1}, கடந்த ஆண்டு இதே நேரத்தில் {3} இருந்ததைவிட {2}% குறைந்துள்ளது."
  },
  "Robberies: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Robberies: {0} reports in October. {1} this year compared to {2} at the same time last year.",
@@ -368,6 +485,15 @@
   "status": "machine",
   "tr": "கொள்ளைகள்: செப்டம்பரில் {0} அறிக்கைகள். {1} இந்த ஆண்டு, கடந்த ஆண்டு இதே நேரத்தில் {3} இல் இருந்து {2}% அதிகமாகும்."
  },
+ "Shootings: {0} report in November. {1} this year. |one,other": {
+  "back": "Shootings: {0} report in November. This year, {1}.",
+  "created": "2026-12-10",
+  "en": "Shootings: {0} report in November. {1} this year.",
+  "example": "Shootings: 1 report in November. 9 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "துப்பாக்கிச் சூடுகள்: நவம்பரில் {0} அறிக்கை. இந்த ஆண்டில் {1} ."
+ },
  "Shootings: {0} report in October. {1} this year. |one,other": {
   "back": "Shootings: {0} report in October. This year {1} .",
   "created": "2026-11-13",
@@ -422,6 +548,15 @@
   "status": "machine",
   "tr": "துப்பாக்கிச் சூடுகள்: செப்டம்பரில் {0} அறிக்கைகள். இந்த ஆண்டு {1} ."
  },
+ "Stolen vehicles: {0} report in November. {1} this year, down {2}% from {3} by this time last year. |one,other,other,other": {
+  "back": "Stolen vehicles: {0} report in November. {1} This year, this year is {2}% lower than the same time last year when there were {3}.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} report in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 1 report in November. 28 this year, down 3% from 29 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "திருடப்பட்ட வாகனங்கள்: நவம்பரில் {0} அறிக்கை. {1} இந்த ஆண்டு, கடந்த ஆண்டு இதே நேரத்தில் {3} இருந்ததைவிட {2}% குறைந்துள்ளது."
+ },
  "Stolen vehicles: {0} report in October. {1} this year, compared with {2} by this time last year. |one,other,other": {
   "back": "Stolen vehicles: {0} report in October. {1} this year compared to {2} at the same time last year.",
   "created": "2026-11-14",
@@ -457,6 +592,24 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "திருடப்பட்ட வாகனங்கள்: செப்டம்பரில் {0} அறிக்கை. {1} இந்த ஆண்டு, கடந்த ஆண்டு இதே நேரத்தில் {3} {2}% குறைந்துள்ளது."
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Stolen vehicles: {0} reported in November. This year, {1} are down {2}% from {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 0 reports in November. 36 this year, down 31% from 52 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "திருடப்பட்ட வாகனங்கள்: {0} நவம்பரில் அறிக்கைகள் அளிக்கின்றன. இந்த ஆண்டு {1}, கடந்த ஆண்டு இதே நேரத்தில் {3} இருந்ததைவிட {2}% குறைந்துள்ளது."
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Stolen vehicles: Reports are filed on November {0}. This year, {1} are up {2}% compared to {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 3 reports in November. 49 this year, up 26% from 39 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "திருடப்பட்ட வாகனங்கள்: {0} நவம்பரில் அறிக்கைகள் அளிக்கின்றன. இந்த ஆண்டில் {1}, கடந்த ஆண்டு இதே நேரத்தில் {3} இருந்ததைவிட {2}% அதிகரித்துள்ளது."
  },
  "Stolen vehicles: {0} reports in October. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
   "back": "Stolen vehicles: {0} reports in October. {1} This year, {3} is down {2}% at the same time last year.",
@@ -502,6 +655,24 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "வாகனங்களிலிருந்து திருட்டு: அக்டோபரில் {0} அறிக்கை. {1} இந்த ஆண்டு, கடந்த ஆண்டு இதே நேரத்தில் {3} {2}% ஆக இருந்தது."
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Theft from vehicles: {0} reports are reported in November. This year, {1} are down {2}% compared to {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 0 reports in November. 33 this year, down 11% from 37 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "வாகனங்களிலிருந்து திருட்டு: {0} நவம்பரில் அறிக்கைகள் அளிக்கின்றன. இந்த ஆண்டு {1}, கடந்த ஆண்டு இதே நேரத்தில் {3} இருந்ததைவிட {2}% குறைந்துள்ளது."
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Theft from vehicles: Reports are issued on November {0}. This year, {1} are up {2}% compared to {3} at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 2 reports in November. 28 this year, up 8% from 26 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "வாகனங்களிலிருந்து திருட்டு: {0} நவம்பரில் அறிக்கைகள் அளிக்கின்றன. இந்த ஆண்டில் {1}, கடந்த ஆண்டு இதே நேரத்தில் {3} இருந்ததைவிட {2}% அதிகரித்துள்ளது."
  },
  "Theft from vehicles: {0} reports in October. {1} this year, down {2}% from {3} by this time last year. |other,other,one,other": {
   "back": null,
@@ -574,6 +745,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "நாங்கள் கண்காணிக்கும் வகைகளில் அக்டோபரில் {name} இல் காவல்துறைக்கு எந்த அறிக்கையும் இல்லை. காவல்துறைக்கு ஒரு புகார் எவரும் குற்றம் சாட்டப்பட்டதாக அர்த்தமல்ல."
+ },
+ "{name}: safety update for November {0} |other": {
+  "back": "{name}: Security Update for November {0}",
+  "created": "2026-12-10",
+  "en": "{name}: safety update for November {0}",
+  "example": "Bendale South: safety update for November 2026",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "{name}: நவம்பர் {0} க்கான பாதுகாப்பு புதுப்பிப்பு"
  },
  "{name}: safety update for October {0} |other": {
   "back": "{name}: Security Update for October {0}",

@@ -1,4 +1,13 @@
 {
+ "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Attacks: {0} reported in November. {1} years, {2}%, {3} increased at the same time last year.",
+  "created": "2026-12-10",
+  "en": "Assaults: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Assaults: 16 reports in November. 127 this year, up 9% from 116 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "بریدونه: {0} په نومبر کې راپور ورکوی. {1} کال، {2}%, {3} تیر کال په همدې وخت کې زیات شوی دی."
+ },
  "Assaults: {0} reports in October. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
   "back": null,
   "created": "2026-11-13",
@@ -16,6 +25,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "بریدونه: {0} په سپتمبر کې راپور ورکوی. {1} کال، د تیر کال {3} {2}% کمه ده."
+ },
+ "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Entry for theft: {0} reported in November. {1} years, {2}% increased {3} times last year.",
+  "created": "2026-12-10",
+  "en": "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Break-ins: 2 reports in November. 31 this year, up 55% from 20 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "د غلا لپاره ننوتل: {0} په نومبر کې راپور ورکوی. {1} کال، {2}% {3} تیر کال په همدې وخت کې زیات شوی دی."
  },
  "Break-ins: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Entry for theft: {0} reported in October. {1} years, compared to {2} years at the same time.",
@@ -43,6 +61,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "د غلا لپاره ننوتل: {0} په سپتمبر کې راپور ورکوی. {1} کال، د تیر کال په همدې وخت {2}% {3} زیات شوی."
+ },
+ "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |other": {
+  "back": "In November, there were {0} reports to the police at {name}. Reporting to the police does not mean who has been charged.",
+  "created": "2026-12-10",
+  "en": "In November, there were {0} reports to police in {name}. A report to police does not mean anyone was charged.",
+  "example": "In November, there were 34 reports to police in Thorncliffe Park. A report to police does not mean anyone was charged.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "په نومبر کې، پولیسو ته {0} راپورونه {name}. پولیسو ته راپور ورکول معنی نه لری چې څوک تورن شوی دی."
  },
  "In October, there were {0} reports to police in {name}. A report to police does not mean anyone was charged. |other": {
   "back": "In October, there were {0} reports to police in {name}. Reporting to the police does not mean who has been charged.",
@@ -80,6 +107,24 @@
   "status": "machine",
   "tr": "لوټ مار: {0} په سپتمبر کې راپور ورکړئ. {1} کال، له تیر کال {3} {2}% کم شوی."
  },
+ "Robberies: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Loot Mar: Reported on November {0}. {1} years, {2}% less compared to last year's {3}.",
+  "created": "2026-12-10",
+  "en": "Robberies: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Robberies: 3 reports in November. 16 this year, down 11% from 18 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "لوټ مار: {0} په نومبر کې راپور ورکوی. {1} کال، د تیر کال {3} {2}% په پرتله لږ شوی."
+ },
+ "Shootings: {0} reports in November. {1} this year. |other,other": {
+  "back": "Shootings: {0} reported in November. {1} years.",
+  "created": "2026-12-10",
+  "en": "Shootings: {0} reports in November. {1} this year.",
+  "example": "Shootings: 0 reports in November. 2 this year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "ډزې: {0} په نومبر کې راپور ورکوی. {1} کال."
+ },
  "Shootings: {0} reports in October. {1} this year. |other,other": {
   "back": "Shoots: {0} reported in October. {1} years.",
   "created": "2026-11-13",
@@ -98,6 +143,15 @@
   "status": "machine",
   "tr": "ډزې: {0} په سپتمبر کې راپور ورکوی. {1} کال."
  },
+ "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Stolen cars: {0} reported in November. {1} years, a {2}% decrease compared to {3} last year.",
+  "created": "2026-12-10",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 6 reports in November. 51 this year, down 25% from 68 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "غلا شوي موټرونه: {0} په نومبر کې راپور ورکوی. {1} کال، د تیر کال {3} {2}% په پرتله لږ شوی."
+ },
  "Stolen vehicles: {0} reports in October. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
   "back": null,
   "created": "2026-11-13",
@@ -115,6 +169,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "غلا شوي موټرونه: {0} په سپتمبر کې راپور ورکوی. {1} کال، د تیر کال {3} {2}% کمه ده."
+ },
+ "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "Car theft: reported on November {0}. {1} years, less than {3}.{2}% last year.",
+  "created": "2026-12-10",
+  "en": "Theft from vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Theft from vehicles: 6 reports in November. 47 this year, down 2% from 48 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "له موټرو غلا: {0} په نومبر کې راپور ورکوی. {1} کال، د تیر کال {3} {2}% په پرتله لږ شوی."
  },
  "Theft from vehicles: {0} reports in October. {1} this year, compared with {2} by this time last year. |other,other,other": {
   "back": "Car thefts: {0} reported in October. {1} years, compared to {2} years in the same time.",
@@ -142,6 +205,15 @@
   "reviewed_by": "",
   "status": "machine",
   "tr": "له موټرو غلا: {0} په سپتمبر کې راپور ورکوی. {1} کال، د تیر کال په همدې وخت {2}% {3} زیات شوی."
+ },
+ "{name}: safety update for November {0} |other": {
+  "back": "{name}: Safety Update for November {0}",
+  "created": "2026-12-10",
+  "en": "{name}: safety update for November {0}",
+  "example": "Thorncliffe Park: safety update for November 2026",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "{name}: د نومبر میاشتې لپاره د خوندیتوب تازه معلومات {0}"
  },
  "{name}: safety update for October {0} |other": {
   "back": "{name}: Safety update for October {0}",
