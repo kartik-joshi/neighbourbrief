@@ -168,11 +168,11 @@ def layer_total(layer: str) -> int:
     return int(data.get("count") or 0)
 
 
-def guard_complete(layer: str, period: str) -> None:
+def guard_complete(layer: str, period: str) -> int:
     """Refuse data fetched while TPS is reloading a layer (seen live: YTD_CRIME_WM was empty for a
     while after its daily refresh). Empty, or well below the most records seen this `period`
     (calendar year for the current-year layer), means "not ready": raise, so `cached` keeps the
-    last good copy instead of saving zeros."""
+    last good copy instead of saving zeros. Returns the layer's record count."""
     total = layer_total(layer)
     if total == 0:
         raise TPSUnavailable(REFRESHING.format(layer=layer, state="empty"))
@@ -180,6 +180,7 @@ def guard_complete(layer: str, period: str) -> None:
     if best and total < DROP_TOLERANCE * best:
         raise TPSUnavailable(REFRESHING.format(layer=layer, state=f"partly loaded: {total:,} of about {best:,} records"))
     note_total(layer, total, period)
+    return total
 
 
 def _total_path(layer: str):
@@ -208,8 +209,15 @@ def period_for(layer: str) -> str:
     return str(_dt.date.today().year) if layer == YTD_LAYER else "all"
 
 
-def _complete(layer: str, period: str, rows: list[dict]) -> list[dict]:
-    guard_complete(layer, period)
+def _complete(layer: str, period: str, fetch) -> list[dict]:
+    """Rows from `fetch()`, with the layer checked before and after. Checking only afterwards is not
+    enough: a reload that ends between the two makes an empty answer look like a real zero (Dec 10,
+    2026: three neighbourhoods were published with no reported crime)."""
+    before = guard_complete(layer, period)
+    rows = fetch()
+    after = guard_complete(layer, period)
+    if before != after:
+        raise TPSUnavailable(REFRESHING.format(layer=layer, state=f"changing: {before:,} then {after:,} records"))
     return rows
 
 
@@ -225,7 +233,7 @@ def fetch_ytd(hood_id: str) -> list[dict]:
     return cached(
         f"ytd_{hood_id}",
         lambda: _complete(YTD_LAYER, period_for(YTD_LAYER),
-                          query_all(YTD_LAYER, _hood_where("HOOD_158", hood_id), YTD_FIELDS)),
+                          lambda: query_all(YTD_LAYER, _hood_where("HOOD_158", hood_id), YTD_FIELDS)),
     )
 
 
@@ -244,7 +252,7 @@ def fetch_mci_year(hood_id: str, year: int) -> list[dict]:
     where = f"{_hood_where(f['hood'], hood_id)} AND {f['report_year']}='{year}'"
     return cached(
         f"mci_{hood_id}_{year}",
-        lambda: _complete(MCI_LAYER, "all", query_all(MCI_LAYER, where, ["EVENT_UNIQUE_ID", f["report_date"], f["category"]])),
+        lambda: _complete(MCI_LAYER, "all", lambda: query_all(MCI_LAYER, where, ["EVENT_UNIQUE_ID", f["report_date"], f["category"]])),
         ttl=7 * 24 * 3600,  # historic years change rarely
     )
 
@@ -261,7 +269,7 @@ def fetch_category_year(key: str, hood_id: str, year: int) -> list[dict]:
     layer = PREV_YEAR_LAYERS[key]
     where = f"{_hood_where('HOOD_158', hood_id)} AND REPORT_YEAR={int(year)}"
     rows = cached(f"{layer}_{hood_id}_{year}",
-                  lambda: _complete(layer, "all", query_all(layer, where, ["EVENT_UNIQUE_ID", "REPORT_DATE"])),
+                  lambda: _complete(layer, "all", lambda: query_all(layer, where, ["EVENT_UNIQUE_ID", "REPORT_DATE"])),
                   ttl=7 * 24 * 3600)
     return [{**r, "CATEGORY": key} for r in rows]
 
@@ -295,7 +303,7 @@ def fetch_assets(hood_id: str) -> list[dict]:
     """Community services TPS lists for one neighbourhood (Community_Assets_TO)."""
     return cached(
         f"assets_{hood_id}",
-        lambda: _complete(ASSETS_LAYER, "all", query_all(ASSETS_LAYER, _hood_where(pick_field(ASSETS_LAYER, ["HoodID"]), hood_id),
+        lambda: _complete(ASSETS_LAYER, "all", lambda: query_all(ASSETS_LAYER, _hood_where(pick_field(ASSETS_LAYER, ["HoodID"]), hood_id),
                                                          ASSET_FIELDS)),
         ttl=7 * 24 * 3600,
     )

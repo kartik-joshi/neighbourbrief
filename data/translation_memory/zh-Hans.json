@@ -1,4 +1,13 @@
 {
+ "Assaults: {0} report in November. {1} this year, up {2}% from {3} by this time last year. |other,other,other,other": {
+  "back": "The Attack: {0} report will be released in November. This year, {1} is a {2}% increase compared to {3} in the same period last year.",
+  "created": "2026-12-16",
+  "en": "Assaults: {0} report in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Assaults: 1 report in November. 23 this year, up 21% from 19 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "袭击：{0}报告将于十一月发布。{1}今年，比去年同期的{3}增长了{2}%。"
+ },
  "Assaults: {0} report in October. {1} this year, the same as by this time last year. |other,other": {
   "back": "Attack: {0} Report released in October. {1} This year, just like this time last year.",
   "created": "2026-11-13",

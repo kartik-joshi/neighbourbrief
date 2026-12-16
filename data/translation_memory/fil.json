@@ -854,6 +854,15 @@
   "status": "machine",
   "tr": "Panloloob: {0} ulat noong Nobyembre. {1} ngayong taon, kumpara sa {2} noong nakaraang taon."
  },
+ "Break-ins: {0} report in November. {1} this year, compared with {2} by this time last year. |one,one,other": {
+  "back": "Undertaking: {0} report in November. {1} this year, compared to {2} last year.",
+  "created": "2026-12-16",
+  "en": "Break-ins: {0} report in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Break-ins: 1 report in November. 12 this year, compared with 9 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Panloloob: {0} ulat noong Nobyembre. {1} ngayong taon, kumpara sa {2} noong nakaraang taon."
+ },
  "Break-ins: {0} report in November. {1} this year, down {2}% from {3} by this time last year. |one,one,one,other": {
   "back": "Overview: {0} report in November. {1} this year, down {2}% from {3} last year.",
   "created": "2026-12-10",
@@ -1115,6 +1124,15 @@
   "status": "machine",
   "tr": "Panloloob: {0} ulat noong Nobyembre. {1} ngayong taon, bumaba ng {2}% mula sa {3} noong nakaraang taon."
  },
+ "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |one,other,other,one": {
+  "back": "Infiltration: {0} reports in November. {1} this year, down {2}% from {3} last year.",
+  "created": "2026-12-16",
+  "en": "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Break-ins: 3 reports in November. 49 this year, down 14% from 57 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Panloloob: {0} ulat noong Nobyembre. {1} ngayong taon, bumaba ng {2}% mula sa {3} noong nakaraang taon."
+ },
  "Break-ins: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,one,other,other": {
   "back": "Flooding: {0} reports in November. {1} this year, down {2}% from {3} last year.",
   "created": "2026-12-10",
@@ -1187,6 +1205,15 @@
   "status": "machine",
   "tr": "Panloloob: {0} ulat noong Nobyembre. {1} ngayong taon, tumaas ng {2}% mula sa {3} noong nakaraang taon."
  },
+ "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,one,one,one": {
+  "back": "Flooding: {0} reports in November. {1} this year, up {2}% from {3} last year.",
+  "created": "2026-12-16",
+  "en": "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Break-ins: 16 reports in November. 122 this year, up 8% from 113 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Panloloob: {0} ulat noong Nobyembre. {1} ngayong taon, tumaas ng {2}% mula sa {3} noong nakaraang taon."
+ },
  "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,one,other,one": {
   "back": "Admission: {0} reports in November. {1} this year, up {2}% from {3} last year.",
   "created": "2026-12-10",
@@ -1201,6 +1228,15 @@
   "created": "2026-12-10",
   "en": "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
   "example": "Break-ins: 9 reports in November. 76 this year, up 62% from 47 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Panloloob: {0} ulat noong Nobyembre. {1} ngayong taon, tumaas ng {2}% mula sa {3} noong nakaraang taon."
+ },
+ "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year. |other,other,one,other": {
+  "back": "Flooding: {0} reports in November. {1} this year, up {2}% from {3} last year.",
+  "created": "2026-12-16",
+  "en": "Break-ins: {0} reports in November. {1} this year, up {2}% from {3} by this time last year.",
+  "example": "Break-ins: 6 reports in November. 59 this year, up 5% from 56 by this time last year.",
   "reviewed_by": "",
   "status": "machine",
   "tr": "Panloloob: {0} ulat noong Nobyembre. {1} ngayong taon, tumaas ng {2}% mula sa {3} noong nakaraang taon."
@@ -1754,6 +1790,15 @@
   "status": "machine",
   "tr": "Panghoholdap: {0} ulat noong Nobyembre. {1} ngayong taon, kumpara sa {2} noong nakaraang taon."
  },
+ "Robberies: {0} reports in November. {1} this year, compared with {2} by this time last year. |one,other,other": {
+  "back": "Robbery: {0} reports in November. {1} this year, compared to {2} last year.",
+  "created": "2026-12-16",
+  "en": "Robberies: {0} reports in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Robberies: 2 reports in November. 6 this year, compared with 9 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Panghoholdap: {0} ulat noong Nobyembre. {1} ngayong taon, kumpara sa {2} noong nakaraang taon."
+ },
  "Robberies: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |one,one,one,one": {
   "back": "Robbery: {0} reports in November. {1} this year, down {2}% from {3} last year.",
   "created": "2026-12-10",
@@ -2263,6 +2308,15 @@
   "created": "2026-12-10",
   "en": "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
   "example": "Stolen vehicles: 0 reports in November. 44 this year, down 14% from 51 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "Mga ninakaw na sasakyan: {0} ulat noong Nobyembre. {1} ngayong taon, bumaba ng {2}% mula sa {3} noong nakaraang taon."
+ },
+ "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year. |other,one,other,one": {
+  "back": "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} last year.",
+  "created": "2026-12-16",
+  "en": "Stolen vehicles: {0} reports in November. {1} this year, down {2}% from {3} by this time last year.",
+  "example": "Stolen vehicles: 6 reports in November. 58 this year, down 6% from 62 by this time last year.",
   "reviewed_by": "",
   "status": "machine",
   "tr": "Mga ninakaw na sasakyan: {0} ulat noong Nobyembre. {1} ngayong taon, bumaba ng {2}% mula sa {3} noong nakaraang taon."

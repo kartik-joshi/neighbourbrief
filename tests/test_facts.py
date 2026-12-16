@@ -209,6 +209,28 @@ def test_layer_refresh_guard_keeps_the_last_good_copy(tmp_path, monkeypatch):
     assert tps.fetch_ytd("130") == [{"EVENT_UNIQUE_ID": "B2"}]
 
 
+def test_empty_answer_during_a_reload_is_refused_even_if_the_reload_then_finishes(tmp_path, monkeypatch):
+    """Rows fetched while the layer was empty, which was full again by the time it was checked, were
+    saved as zeros (Dec 10, 2026: Beechborough-Greenbrook went live with 0 assaults instead of 69)."""
+    import pytest
+    from app.data import tps
+    monkeypatch.setattr(tps, "CACHE_DIR", tmp_path)
+    monkeypatch.setattr(tps, "SNAPSHOT_DIR", tmp_path / "none")
+    state = {"total": 0}
+    monkeypatch.setattr(tps, "layer_total", lambda layer: state["total"])
+
+    def fetch_then_reload_finishes(layer, where, fields):
+        state["total"] = 49000
+        return []
+    monkeypatch.setattr(tps, "query_all", fetch_then_reload_finishes)
+    with pytest.raises(tps.TPSUnavailable, match="being refreshed"):
+        tps.fetch_ytd("112")
+    state["total"] = 45000                                                  # loading: passes the 80% rule, then grows
+    with pytest.raises(tps.TPSUnavailable, match="45,000 then 49,000"):
+        tps.fetch_ytd("112")
+    assert not (tmp_path / "ytd_112.json").exists()
+
+
 def test_refresh_guard_baseline_comes_from_any_check(tmp_path, monkeypatch):
     """A partly reloaded layer is refused even before the guard's first fetch, as long as the size
     was seen anywhere (Status page, Data health)."""
@@ -306,3 +328,31 @@ def test_layer_schema_never_keeps_map_styling(monkeypatch, tmp_path):
     assert "X-Amz" not in "".join(p.read_text() for p in tmp_path.glob("*.json"))
     (tmp_path / "schema_OLD_LAYER.json").write_text(json.dumps(meta))  # a copy saved before the fix
     assert "drawingInfo" not in tps.schema("OLD_LAYER")
+
+
+def test_site_recount_catches_false_zeros(tmp_path):
+    """The independent recount before publishing: distinct events, Toronto dates, exact match."""
+    import datetime as dt
+    import importlib.util
+    import json
+    from pathlib import Path
+    spec = importlib.util.spec_from_file_location("vsn", Path(__file__).resolve().parent.parent / "scripts" / "verify_site_numbers.py")
+    vsn = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(vsn)
+
+    def row(event, *when):
+        ms = int(dt.datetime(2026, *when, tzinfo=dt.timezone.utc).timestamp() * 1000)
+        return {"EVENT_UNIQUE_ID": event, "REPORT_DATE_AGOL": ms, "CRIME_TYPE": "Assault", "HOOD_158": "112"}
+    rows = [row("A", 3, 1, 15), row("A", 3, 1, 15), row("B", 11, 5, 15),
+            row("C", 12, 1, 4, 30)]                        # 11:30 p.m. Nov 30 in Toronto
+    (tmp_path / "neighbourhoods").mkdir()
+
+    def site(month, ytd):
+        (tmp_path / "neighbourhoods" / "112.json").write_text(json.dumps({
+            "neighbourhood": {"id": "112", "name": "Beechborough-Greenbrook"},
+            "period": {"month_start": "2026-11-01", "month_end": "2026-11-30"},
+            "reported_crime": [{"key": "Assault", "label": "Assaults", "month": month, "ytd": ytd}]}))
+        return vsn.compare(tmp_path, rows)
+    assert site(2, 3) == (2, [])
+    compared, wrong = site(0, 0)
+    assert compared == 2 and len(wrong) == 2 and "is 0 on the site, 3 in TPS data" in wrong[1]

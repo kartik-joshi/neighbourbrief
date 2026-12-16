@@ -7,7 +7,8 @@
 #   2. stops if this month's update is already published;
 #   3. waits (exits, to try again the next morning) until TPS has updated its data at least 3 days after
 #      the month ended, so late reports for the last days of the month are in;
-#   4. builds all 158 neighbourhoods, crawls the built site, and publishes only if the crawl is clean;
+#   4. builds all 158 neighbourhoods, crawls the built site and recounts its numbers from TPS data
+#      (verify_site_numbers.py), and publishes only if both are clean;
 #   5. checks the live site, records the month as done and shows a Mac notification either way.
 # Logs: deploy/logs/monthly-YYYY-MM.log
 #
@@ -66,6 +67,7 @@ fi
 notify "updating the site" "Building $MONTH for all 158 neighbourhoods (20-40 min)"
 caffeinate -i .venv/bin/python scripts/build_public_site.py --hoods all --base-url "$URL" --out public_site || fail "site build failed"
 .venv/bin/python scripts/check_public_site.py || fail "the built site has broken pages, so nothing was published"
+.venv/bin/python scripts/verify_site_numbers.py public_site || fail "the built numbers do not match a fresh recount of TPS data, so nothing was published; run it again later"
 scripts/publish_site.sh --no-build --owner "$OWNER" --ssh-host "$SSH_HOST" || fail "publishing to GitHub failed"
 
 # 5. the live site

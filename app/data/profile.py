@@ -37,7 +37,7 @@ def fetch_collisions(hood_id: str, year: int) -> list[dict]:
     """Collisions in one neighbourhood for `year` and the year before (one cached file)."""
     where = f"HOOD_158 = '{hood_id}' AND OCC_YEAR IN ('{year}', '{year - 1}')"
     return tps.cached(f"collisions_{hood_id}_{year}",
-                      lambda: tps._complete(COLLISIONS_LAYER, "all", tps.query_all(COLLISIONS_LAYER, where, COLLISION_FIELDS)))
+                      lambda: tps._complete(COLLISIONS_LAYER, "all", lambda: tps.query_all(COLLISIONS_LAYER, where, COLLISION_FIELDS)))
 
 
 def fetch_trend_all() -> list[dict]:

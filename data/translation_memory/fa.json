@@ -764,6 +764,15 @@
   "status": "machine",
   "tr": "خودروهای سرقت‌شده: گزارش {0} در سپتامبر است. {1} امسال، {2}% نسبت به {3} سال گذشته افزایش یافته است."
  },
+ "Theft from vehicles: {0} report in November. {1} this year, compared with {2} by this time last year. |one,other,other": {
+  "back": "Car theft: Report {0} in November. {1} this year, compared to {2} at the same time last year.",
+  "created": "2026-12-16",
+  "en": "Theft from vehicles: {0} report in November. {1} this year, compared with {2} by this time last year.",
+  "example": "Theft from vehicles: 1 report in November. 6 this year, compared with 27 by this time last year.",
+  "reviewed_by": "",
+  "status": "machine",
+  "tr": "سرقت از خودرو: گزارش {0} در نوامبر است. {1} امسال، در مقایسه با {2} تا همین زمان سال گذشته."
+ },
  "Theft from vehicles: {0} report in November. {1} this year, down {2}% from {3} by this time last year. |one,other,other,other": {
   "back": "Car theft: Report {0} is in November. {1} this year is {2}% less than {3} up to this time last year.",
   "created": "2026-12-10",
